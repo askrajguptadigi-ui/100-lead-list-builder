@@ -1,0 +1,1412 @@
+{
+ "niche": "I help experienced IT professionals in India move into AI careers through a 12 week coaching program.",
+ "niche_type": "professional",
+ "location": "India",
+ "job_titles": [
+  "Technical Lead",
+  "Project Manager",
+  "Senior Software Engineer",
+  "Senior Java Developer",
+  "Test Lead",
+  "Engineering Manager",
+  "Data Engineer",
+  "Solution Architect",
+  "DevOps Engineer",
+  "Delivery Manager",
+  "Software Engineer",
+  "IT Project Manager",
+  "Tech Lead",
+  "IT Consultant",
+  "Cloud Engineer",
+  "Architect",
+  ".NET Developer",
+  "Scrum Master",
+  "Program Manager",
+  "Test Manager",
+  "Service Delivery Manager",
+  "Java Developer",
+  "Senior Data Analyst",
+  "Senior Business Analyst",
+  "Test Engineer",
+  "Business Analyst",
+  "Senior Manager"
+ ],
+ "not_buyers": [
+  "Career Coach",
+  "AI Trainer",
+  "Recruiter",
+  "Talent Acquisition"
+ ],
+ "assumptions": [
+  "Location is India, as the statement says. Some lists use Bengaluru, Hyderabad or Pune.",
+  "Experienced was read as about 8 years or more, so the lists use titles such as Technical Lead, Project Manager and Test Manager.",
+  "AI careers was read as both hands-on and non-coding AI roles, because many of these titles no longer code daily."
+ ],
+ "persona": {
+  "who": "Technical leads, senior engineers, test managers, project and delivery managers, architects in Indian IT services and captive centres",
+  "wants": "A paid AI role that uses their experience, without starting again as a fresher",
+  "fears": [
+   "Layoffs of mid level staff",
+   "Being replaced by younger AI talent",
+   "Losing pay in a switch"
+  ],
+  "symptoms": [
+   "Takes AI courses",
+   "Posts new AI certificates",
+   "Has AI in the headline but an old job title",
+   "Asks for an AI roadmap"
+  ],
+  "awareness": "Solution aware or product aware",
+  "job_titles": [
+   "Technical Lead",
+   "Senior Software Engineer",
+   "IT Project Manager",
+   "Delivery Manager",
+   "Test Manager",
+   "Test Lead",
+   "Engineering Manager",
+   "Solution Architect",
+   "Scrum Master",
+   "Program Manager",
+   "DevOps Engineer",
+   "Data Engineer",
+   "Java Developer",
+   "Business Analyst",
+   "Service Delivery Manager"
+  ],
+  "influencers": [
+   "Andrew Ng",
+   "Krish Naik",
+   "Aishwarya Srinivasan",
+   "Dipanjan Sarkar",
+   "Brij Kishore Pandey",
+   "Allie K. Miller"
+  ],
+  "communities": [
+   "Analytics Vidhya",
+   "TensorFlow User Group",
+   "Google Developer Groups",
+   "PMI",
+   "IEEE",
+   "DeepLearning.AI",
+   "Kaggle",
+   "NASSCOM",
+   "AWS Community Builders",
+   "GenAI Collective"
+  ],
+  "events": [
+   "Cypher",
+   "DataHack Summit",
+   "India AI Impact Summit",
+   "GIDS",
+   "Bangalore AI Tech Talks"
+  ],
+  "course_providers": [
+   "upGrad",
+   "Great Learning",
+   "Simplilearn",
+   "Scaler",
+   "Coursera",
+   "TalentSprint"
+  ]
+ },
+ "skipped": {
+  "hiring": "The buyer is an employee who pays for a career move, not a company that hires. Those lists went to certifications, Google and buying intent."
+ },
+ "lists": [
+  {
+   "name": "Technical leads who follow Andrew Ng",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Technical Lead"
+   ],
+   "why": "Leads who follow the best known AI teacher have already decided AI matters for them.",
+   "hook": "Saw that you follow Andrew Ng. Those courses got a lot of tech leads started.",
+   "followers_of": "Andrew Ng",
+   "location": "India",
+   "filters": [
+    "Industry: IT Services and IT Consulting"
+   ]
+  },
+  {
+   "name": "Project managers who follow Andrew Ng",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Project Manager"
+   ],
+   "why": "IT project managers feel the AI shift early and want a route that is not pure coding.",
+   "hook": "An IT project manager who follows Andrew Ng made me look twice.",
+   "followers_of": "Andrew Ng",
+   "location": "India",
+   "filters": [
+    "Industry: IT Services and IT Consulting"
+   ]
+  },
+  {
+   "name": "Bengaluru engineers who follow Krish Naik",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Software Engineer"
+   ],
+   "why": "Krish teaches the switch into AI in India, so those followers are often planning the same move.",
+   "hook": "Saw that you follow Krish Naik. Are you using the videos to move into AI?",
+   "followers_of": "Krish Naik",
+   "location": "Bengaluru"
+  },
+  {
+   "name": "Java developers who follow Krish Naik",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Java Developer"
+   ],
+   "why": "Java developers in service firms who follow an AI teacher are looking past their current stack.",
+   "hook": "A senior Java developer who follows Krish Naik is usually up to something interesting.",
+   "followers_of": "Krish Naik",
+   "location": "India"
+  },
+  {
+   "name": "Test leads who follow Krish Naik",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Test Lead"
+   ],
+   "why": "Testing roles feel the pressure from AI tools first, and these people already look for a way forward.",
+   "hook": "Saw you lead testing and follow Krish Naik. AI is changing QA fast.",
+   "followers_of": "Krish Naik",
+   "location": "India"
+  },
+  {
+   "name": "Engineering managers who follow Aishwarya Srinivasan",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Engineering Manager"
+   ],
+   "why": "Aishwarya Srinivasan writes about AI careers, so managers who follow them care about the career side and not only the tools.",
+   "hook": "I noticed that you follow Aishwarya Srinivasan and those AI career posts.",
+   "followers_of": "Aishwarya Srinivasan",
+   "location": "India",
+   "check": "Confirm the name spelling and a good LinkedIn following before you use it."
+  },
+  {
+   "name": "Data engineers who follow Dipanjan Sarkar",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Data Engineer"
+   ],
+   "why": "Data engineers are one step from AI roles, and Dipanjan Sarkar teaches applied GenAI in India.",
+   "hook": "Saw that you follow Dipanjan Sarkar. Is GenAI part of your data work yet?",
+   "followers_of": "Dipanjan Sarkar",
+   "location": "India",
+   "check": "Confirm the name spelling and a good LinkedIn following before you use it."
+  },
+  {
+   "name": "Solution architects who follow Brij Kishore Pandey",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Solution Architect"
+   ],
+   "why": "Brij Kishore Pandey's diagrams on AI agents speak to architects who want to design AI systems next.",
+   "hook": "You follow Brij Kishore Pandey, so AI architecture must be on your mind.",
+   "followers_of": "Brij Kishore Pandey",
+   "location": "India",
+   "check": "Confirm the name spelling and a good LinkedIn following before you use it."
+  },
+  {
+   "name": "Hyderabad DevOps engineers who follow Brij Kishore Pandey",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DevOps Engineer"
+   ],
+   "why": "DevOps people who follow AI system design content are natural candidates for MLOps roles.",
+   "hook": "DevOps plus an interest in Brij Kishore Pandey's AI posts often points to MLOps.",
+   "followers_of": "Brij Kishore Pandey",
+   "location": "Hyderabad",
+   "check": "Confirm the name spelling and a good LinkedIn following before you use it."
+  },
+  {
+   "name": "Delivery managers who follow Allie K. Miller",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Delivery Manager"
+   ],
+   "why": "Allie K. Miller covers AI for business leaders, which suits senior delivery people who will not go back to coding.",
+   "hook": "Good to see a delivery manager who follows Allie K. Miller on AI at work.",
+   "followers_of": "Allie K. Miller",
+   "location": "India",
+   "check": "Confirm the name spelling and a good LinkedIn following before you use it."
+  },
+  {
+   "name": "Technical leads in Analytics Vidhya",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Technical Lead",
+    "Analytics Vidhya"
+   ],
+   "why": "Analytics Vidhya is a large Indian AI learning community, so a lead who names it is already studying.",
+   "hook": "Saw Analytics Vidhya on your profile next to a tech lead role.",
+   "location": "India"
+  },
+  {
+   "name": "Software engineers in TensorFlow User Group",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Software Engineer",
+    "TensorFlow User Group"
+   ],
+   "why": "They give free evenings to machine learning meetups, which shows real intent.",
+   "hook": "You mention TensorFlow User Group. Have you been to one of their meetups lately?",
+   "location": "India"
+  },
+  {
+   "name": "Engineers in Google Developer Groups",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Software Engineer",
+    "Google Developer Groups"
+   ],
+   "why": "Community minded senior engineers keep learning and invest in new skills.",
+   "hook": "Saw Google Developer Groups on your profile. Any good AI sessions there lately?",
+   "location": "India"
+  },
+  {
+   "name": "Project managers in PMI chapters",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "IT Project Manager",
+    "PMI"
+   ],
+   "why": "PMI members pay every year for their career, so paying for the next step is normal to them.",
+   "hook": "PMI on your profile caught my eye. What do you think AI means for project managers?",
+   "location": "India"
+  },
+  {
+   "name": "Engineering managers in IEEE",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Engineering Manager",
+    "IEEE"
+   ],
+   "why": "IEEE members are senior, pay for membership and follow where the field goes.",
+   "hook": "An engineering manager with IEEE on the profile usually thinks long term.",
+   "location": "India"
+  },
+  {
+   "name": "Tech leads in DeepLearning.AI",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Tech Lead",
+    "DeepLearning.AI"
+   ],
+   "why": "They joined Andrew Ng's learning community and want to use it at work.",
+   "hook": "DeepLearning.AI caught my eye on your profile. Which course did you like most?",
+   "location": "India"
+  },
+  {
+   "name": "Data engineers on Kaggle",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Data Engineer",
+    "Kaggle"
+   ],
+   "why": "Working data people who practise on Kaggle are trying to prove AI skill outside the job.",
+   "hook": "Spotted Kaggle on your profile. Do you compete or mostly learn from notebooks?",
+   "location": "India"
+  },
+  {
+   "name": "Consultants in NASSCOM programmes",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "IT Consultant",
+    "NASSCOM"
+   ],
+   "why": "NASSCOM pushes reskilling in Indian IT, and those who name it take that message seriously.",
+   "hook": "Saw the NASSCOM mention in your profile and thought of its push on AI skills.",
+   "location": "India",
+   "check": "Confirm the community is active and that members write this name in a profile."
+  },
+  {
+   "name": "Cloud engineers in AWS Community Builders",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Cloud Engineer",
+    "AWS Community Builder"
+   ],
+   "why": "They already learn in public and are one step from AI on cloud.",
+   "hook": "AWS Community Builder is a nice badge to have. Are you exploring the AI side of AWS?",
+   "location": "India"
+  },
+  {
+   "name": "Architects in The GenAI Collective",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Architect",
+    "GenAI Collective"
+   ],
+   "why": "A GenAI community member who still has an IT title is in the middle of the switch.",
+   "hook": "Noticed The GenAI Collective on your profile. How are you finding it?",
+   "location": "India",
+   "check": "Confirm the community is active and that members write this name in a profile."
+  },
+  {
+   "name": "Project managers with PMP",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "IT Project Manager",
+    "PMP"
+   ],
+   "why": "They paid and studied hard for PMP, so they will do it again for AI.",
+   "hook": "PMP is no small effort. Have you looked at AI as your next credential?"
+  },
+  {
+   "name": "Technical leads with AWS Certified AI Practitioner",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Technical Lead",
+    "AWS Certified AI Practitioner"
+   ],
+   "why": "An entry level AI certificate shows they have started and now need a real role.",
+   "hook": "Congrats on AWS Certified AI Practitioner. What is the plan after it?"
+  },
+  {
+   "name": "Engineers with Azure AI Fundamentals",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Software Engineer",
+    "Azure AI Fundamentals"
+   ],
+   "why": "First AI certificate done, but the title is still plain software. That gap is what the program closes.",
+   "hook": "Saw Azure AI Fundamentals on your profile. Has it changed the work you get?",
+   "check": "Microsoft changed this exam in 2026. Older holders still show the old name."
+  },
+  {
+   "name": "Developers with Azure AI Engineer Associate",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    ".NET Developer",
+    "Azure AI Engineer Associate"
+   ],
+   "why": "They passed a serious AI exam and still hold a .NET title.",
+   "hook": "A .NET developer with Azure AI Engineer Associate is a rare mix. Are you moving into AI?",
+   "check": "The AI-102 exam was reported as retired on 30 June 2026. Good for past holders."
+  },
+  {
+   "name": "Architects with TOGAF",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Solution Architect",
+    "TOGAF"
+   ],
+   "why": "TOGAF holders are senior and used to paying for structured learning.",
+   "hook": "You hold TOGAF. Does AI architecture come up in your work yet?"
+  },
+  {
+   "name": "Scrum masters with CSM",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Scrum Master",
+    "CSM"
+   ],
+   "why": "Many firms are cutting pure scrum roles, so certified scrum masters look for a new direction.",
+   "hook": "Saw your CSM. Do you feel the scrum master role is changing with AI?"
+  },
+  {
+   "name": "SAFe certified program managers",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Program Manager",
+    "SAFe Agilist"
+   ],
+   "why": "They hold a framework certificate and want to stay relevant in AI programmes.",
+   "hook": "Saw SAFe in your profile. Are AI programmes starting to land on your desk?"
+  },
+  {
+   "name": "Test managers with ISTQB",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Test Manager",
+    "ISTQB"
+   ],
+   "why": "Certified testers with years in the job see AI testing tools arrive and want to be on the right side.",
+   "hook": "ISTQB and a test manager title tell me you know quality. What do you make of AI testing?"
+  },
+  {
+   "name": "Service managers with ITIL",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Service Delivery Manager",
+    "ITIL"
+   ],
+   "why": "ITIL work is a first target for automation, so these managers have a clear reason to move.",
+   "hook": "With ITIL behind you, AI in service desks must be a daily topic."
+  },
+  {
+   "name": "DevOps engineers with CKA",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DevOps Engineer",
+    "CKA"
+   ],
+   "why": "CKA is a hard practical exam. Its holders can reach MLOps faster than most.",
+   "hook": "CKA is a tough one, well done. Have you thought about MLOps from there?"
+  },
+  {
+   "name": "Java developers with Oracle Certified Professional",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Java Developer",
+    "Oracle Certified Professional"
+   ],
+   "why": "They value certificates and work on a stack where AI skill now sets people apart.",
+   "hook": "An Oracle Certified Professional in Java can learn AI faster than most people think."
+  },
+  {
+   "name": "Engineers with Oracle generative AI certificate",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Software Engineer",
+    "OCI Generative AI"
+   ],
+   "why": "Oracle's generative AI exam is popular in Indian IT, and holders want to do more with it.",
+   "hook": "Noticed the OCI Generative AI certificate. Have you been able to use it at work?",
+   "check": "Confirm how holders write this certificate name."
+  },
+  {
+   "name": "Data analysts with Databricks",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Data Analyst",
+    "Databricks Certified"
+   ],
+   "why": "They are close to AI work and have invested in the tools around it.",
+   "hook": "Databricks Certified is a good base for AI work. Is that where you are heading?"
+  },
+  {
+   "name": "Tech leads with Star Performer awards",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Technical Lead",
+    "Star Performer"
+   ],
+   "why": "Service firms give this award to strong people who often feel stuck at the same level.",
+   "hook": "A Star Performer award says your team rates you. Is the next step clear to you?"
+  },
+  {
+   "name": "Technical leads turning to AI, India",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Technical Lead",
+    "transitioning to AI",
+    "India"
+   ],
+   "why": "They write the exact move the program sells on their public profile.",
+   "hook": "Your profile says you are transitioning to AI. How far along are you?",
+   "site": "linkedin.com/in/"
+  },
+  {
+   "name": "Aspiring AI engineers with years in IT",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Aspiring AI Engineer",
+    "India"
+   ],
+   "why": "An aspiring title next to a senior one is a person between two careers.",
+   "hook": "Aspiring AI engineer with a senior IT background is exactly the mix companies talk about.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "Senior Software Engineer",
+    "Technical Lead",
+    "Lead Consultant"
+   ]
+  },
+  {
+   "name": "Project managers who added Generative AI",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Project Manager",
+    "PMP",
+    "Generative AI",
+    "India"
+   ],
+   "why": "A certified manager who adds GenAI to the profile is trying to reposition.",
+   "hook": "I saw GenAI next to PMP on your profile. What made you add it?",
+   "site": "linkedin.com/in/"
+  },
+  {
+   "name": "Testers learning AI",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Test Lead",
+    "India"
+   ],
+   "why": "Test leads who name AI know that manual testing work is shrinking.",
+   "hook": "A test lead who is into AI is ahead of the curve.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "learning AI",
+    "AI enthusiast",
+    "Generative AI"
+   ]
+  },
+  {
+   "name": "Mainframe people learning AI",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Mainframe",
+    "India"
+   ],
+   "why": "Mainframe staff have long experience and a strong reason to change track.",
+   "hook": "Mainframe to AI is a bigger jump than most make. What got you interested?",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "Generative AI",
+    "Machine Learning"
+   ]
+  },
+  {
+   "name": "SAP consultants with GenAI",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "SAP Consultant",
+    "Generative AI",
+    "India"
+   ],
+   "why": "SAP people have deep process knowledge and want to add AI to it.",
+   "hook": "SAP and GenAI together on one profile caught my attention.",
+   "site": "linkedin.com/in/"
+  },
+  {
+   "name": "DBAs moving to data science",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Database Administrator",
+    "India"
+   ],
+   "why": "Cloud took much of the DBA job, so they need a next role and already know data.",
+   "hook": "A DBA already knows data better than most AI beginners do.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "Data Science",
+    "Machine Learning",
+    "AI enthusiast"
+   ]
+  },
+  {
+   "name": "Posts: finished a Generative AI program",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Generative AI",
+    "years of experience",
+    "India"
+   ],
+   "why": "They just finished a course and now face the question of how to get the role.",
+   "hook": "Congrats on finishing your GenAI program. What comes next for you?",
+   "site": "linkedin.com/posts/",
+   "any_of": [
+    "completed",
+    "certificate"
+   ],
+   "recent_days": 90
+  },
+  {
+   "name": "Posts: new AI certificate, just passed",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "AWS Certified AI Practitioner",
+    "happy to share"
+   ],
+   "why": "A fresh pass is the moment when the next step is on their mind.",
+   "hook": "Well done on your new AWS AI certificate.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60
+  },
+  {
+   "name": "Posts: IT career transition to AI",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "career transition",
+    "AI",
+    "IT professional"
+   ],
+   "why": "People who write about the switch are in it or thinking hard about it.",
+   "hook": "Your post on moving from IT into AI made me stop and read.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "Posts: started an IIT AI program",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Executive",
+    "Generative AI"
+   ],
+   "why": "They pay high fees to change career, so budget and intent are both proven.",
+   "hook": "Saw your post about the executive AI program. How is it going with a full time job?",
+   "site": "linkedin.com/posts/",
+   "any_of": [
+    "IIT Roorkee",
+    "IIT Delhi",
+    "IIT Madras",
+    "IISc"
+   ],
+   "recent_days": 90
+  },
+  {
+   "name": "Posts: first AI agent project",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "built my first AI agent"
+   ],
+   "why": "A first project shows action, and the job change usually comes next.",
+   "hook": "Your first AI agent post was good to read. What are you building next?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60
+  },
+  {
+   "name": "Career break people learning AI",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "software engineer",
+    "career break",
+    "India"
+   ],
+   "why": "Experienced IT people coming back after a break need a plan and not only a course.",
+   "hook": "Learning AI during a career break takes discipline.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "Generative AI",
+    "Data Science"
+   ]
+  },
+  {
+   "name": "Support engineers learning AI",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Application Support",
+    "India"
+   ],
+   "why": "Support roles are being automated, and those who learn AI have seen it coming.",
+   "hook": "Application support and AI on one profile. Are you planning a move?",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "AI enthusiast",
+    "learning Python",
+    "Generative AI"
+   ]
+  },
+  {
+   "name": "Data engineers on Kaggle",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "site": "kaggle.com",
+   "terms": [
+    "Data Engineer",
+    "India"
+   ],
+   "why": "They practise on real AI problems in their own time.",
+   "hook": "Found your Kaggle profile. Are you building towards an AI role?"
+  },
+  {
+   "name": "Senior engineers on Stack Overflow",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "site": "stackoverflow.com/users",
+   "terms": [
+    "Senior Software Engineer",
+    "India"
+   ],
+   "why": "Experienced engineers with a public profile that often links to a website or LinkedIn.",
+   "hook": "Came across your Stack Overflow profile.",
+   "check": "Look for signs of interest in AI on the profile before you write."
+  },
+  {
+   "name": "GitHub profiles moving into AI",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "India",
+    "transitioning"
+   ],
+   "why": "A profile text about the change plus code shows both intent and ability.",
+   "hook": "Came across your GitHub profile while looking at people moving into AI.",
+   "site": "github.com",
+   "any_of": [
+    "Machine Learning",
+    "Generative AI",
+    "AI Engineer"
+   ]
+  },
+  {
+   "name": "Kaggle software engineers in India",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Software Engineer",
+    "India"
+   ],
+   "why": "A software engineer who practises on Kaggle is building an AI portfolio in free time.",
+   "hook": "Saw your Kaggle profile. Are you building a portfolio for an AI role?",
+   "site": "kaggle.com",
+   "check": "Confirm that Google shows enough Kaggle profiles."
+  },
+  {
+   "name": "Medium stories on moving from IT to AI",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "software engineer",
+    "India"
+   ],
+   "why": "Writers and commenters on these stories are living the career change.",
+   "hook": "Read your Medium story on moving toward AI.",
+   "site": "medium.com",
+   "any_of": [
+    "transition to AI",
+    "switch to AI",
+    "move into AI"
+   ],
+   "recent_days": 180
+  },
+  {
+   "name": "Dev.to learners documenting AI",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "learning",
+    "AI Engineer",
+    "India"
+   ],
+   "why": "They write down their learning path, which shows a plan that needs support.",
+   "hook": "Your dev.to post on learning AI was honest and useful.",
+   "site": "dev.to",
+   "any_of": [
+    "roadmap",
+    "my journey"
+   ],
+   "recent_days": 180
+  },
+  {
+   "name": "Hugging Face learners",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Software Engineer",
+    "India"
+   ],
+   "why": "Hands on learners who publish there want to be seen as AI people.",
+   "hook": "Noticed your work on Hugging Face.",
+   "site": "huggingface.co",
+   "any_of": [
+    "learning",
+    "AI Agents Course"
+   ],
+   "check": "Confirm that these pages name a real person."
+  },
+  {
+   "name": "Sessionize speakers from Indian IT",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "India",
+    "Architect"
+   ],
+   "why": "Senior people who speak at tech events need AI topics to stay in demand.",
+   "hook": "Your speaker profile on Sessionize mentions AI. Is that your next focus?",
+   "site": "sessionize.com",
+   "any_of": [
+    "Generative AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "GenAI meetups in Bengaluru",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Bangalore",
+    "Generative AI"
+   ],
+   "why": "Those who attend a weekend AI meetup are looking for people and a path.",
+   "hook": "I saw you are part of the Bengaluru GenAI meetup crowd.",
+   "site": "meetup.com",
+   "any_of": [
+    "Bangalore AI Tech Talks",
+    "GenAI Bangalore"
+   ],
+   "check": "Member names may need a Meetup login. Use the event and speaker pages."
+  },
+  {
+   "name": "Analytics Vidhya writers with IT background",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "software engineer",
+    "author"
+   ],
+   "why": "Guest writers there are often working engineers who want to be known for AI.",
+   "hook": "Your article on Analytics Vidhya led me to your profile.",
+   "site": "analyticsvidhya.com",
+   "any_of": [
+    "data science enthusiast",
+    "AI enthusiast"
+   ]
+  },
+  {
+   "name": "Own posts: officially certified in GenAI",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "Generative AI",
+    "certified",
+    "grateful"
+   ],
+   "why": "Fresh certificate posts come from the buyer in person, at a proud moment.",
+   "hook": "Saw your GenAI certificate post. Congratulations.",
+   "filters": [
+    "Author industry: IT Services and IT Consulting"
+   ]
+  },
+  {
+   "name": "Own posts: from IT services to AI",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "IT services",
+    "transition to AI"
+   ],
+   "why": "The author talks about the same switch the program delivers.",
+   "hook": "Your post about going from IT services to AI rang true.",
+   "filters": [
+    "Author industry: IT Services and IT Consulting"
+   ]
+  },
+  {
+   "name": "Own posts: laid off after years in IT",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "laid off",
+    "IT industry",
+    "AI"
+   ],
+   "why": "A lost job makes the change urgent. Be kind and useful in the first message.",
+   "hook": "Read your post about the layoff. Sorry you are going through this.",
+   "check": "Post search has no country filter. Check that the author is in India."
+  },
+  {
+   "name": "Own posts: learning AI beside a job",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "learning AI",
+    "full-time job"
+   ],
+   "why": "People who study after work have shown effort and often lack a clear finish line.",
+   "hook": "Your post on learning AI beside a full-time job was good to read."
+  },
+  {
+   "name": "Krish Naik posts on AI roadmaps",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "Krish Naik",
+    "roadmap"
+   ],
+   "why": "The people who like and comment on Krish Naik's roadmap posts are the list. They ask how to start.",
+   "hook": "You commented on a Krish Naik roadmap post. Did you pick a path?"
+  },
+  {
+   "name": "Andrew Ng posts on AI careers",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "Andrew Ng",
+    "career"
+   ],
+   "why": "The commenters are the list. Those who ask career questions there are ready to talk.",
+   "hook": "Your comment under an Andrew Ng career post caught my eye."
+  },
+  {
+   "name": "TCS layoffs and AI debate",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "TCS",
+    "layoffs",
+    "AI"
+   ],
+   "why": "The comments are the list. Experienced IT staff share their worry in public there.",
+   "hook": "Saw your comment in the TCS and AI discussion."
+  },
+  {
+   "name": "Viral posts: will AI replace IT jobs",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "AI",
+    "IT jobs",
+    "India",
+    "reskill"
+   ],
+   "why": "The comments are the list. People who argue here feel the threat to their own job.",
+   "hook": "You made a fair point in that thread on AI and IT jobs.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60
+  },
+  {
+   "name": "Viral posts: comment roadmap for the PDF",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "AI Engineer",
+    "roadmap"
+   ],
+   "why": "The commenters are the list. They asked for an AI roadmap in public, one step before asking for a guide.",
+   "hook": "You asked for the AI engineer roadmap on a post. Was it any use?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60,
+   "any_of": [
+    "comment AI",
+    "comment roadmap"
+   ]
+  },
+  {
+   "name": "Aishwarya Srinivasan posts on AI careers",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "Aishwarya Srinivasan",
+    "AI career"
+   ],
+   "why": "The people who like and comment are the list. They follow Aishwarya Srinivasan for career advice.",
+   "hook": "I found your comment on an Aishwarya Srinivasan career post.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "check": "Confirm the name spelling and a good LinkedIn following before you use it."
+  },
+  {
+   "name": "Technical leads who studied at upGrad",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Technical Lead",
+    "upGrad"
+   ],
+   "why": "upGrad learners pay large fees for a career change while they work.",
+   "hook": "Saw upGrad on your profile. Did the course lead to the role you wanted?"
+  },
+  {
+   "name": "Engineers who studied at Great Learning",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Software Engineer",
+    "Great Learning"
+   ],
+   "why": "They bought a long AI or data course and many still hold the same title.",
+   "hook": "Great Learning on your profile made me curious. Are you using it in your job yet?"
+  },
+  {
+   "name": "Project managers on Simplilearn",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Project Manager",
+    "Simplilearn"
+   ],
+   "why": "They use paid online courses to move up, so a guided AI program feels familiar.",
+   "hook": "Saw Simplilearn on your profile. Did you take an AI course there?"
+  },
+  {
+   "name": "Data engineers from Scaler",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Data Engineer",
+    "Scaler"
+   ],
+   "why": "Scaler students pay to reach better jobs, and AI is the next one.",
+   "hook": "I see you went through Scaler. Is an AI role next on the list?",
+   "check": "Scaler can also be a company or a word. Check the first page."
+  },
+  {
+   "name": "Business analysts on Coursera",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Business Analyst",
+    "Coursera"
+   ],
+   "why": "Analysts who show Coursera courses learn alone and may want guidance.",
+   "hook": "Learning on Coursera with a full time job takes effort. How do you keep it going?"
+  },
+  {
+   "name": "Architects who studied at TalentSprint",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Architect",
+    "TalentSprint"
+   ],
+   "why": "TalentSprint runs IISc and IIT programmes for experienced staff, so these people have budget.",
+   "hook": "TalentSprint programmes are intense. How was yours?"
+  },
+  {
+   "name": "Events on Generative AI careers",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "Generative AI career"
+   ],
+   "why": "People who sign up for an AI career event want help with the move now.",
+   "hook": "Saw that you signed up for the GenAI career session.",
+   "check": "Choose an event with many attendees from India."
+  },
+  {
+   "name": "Events on AI for project managers",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "AI for project managers"
+   ],
+   "why": "These attendees are managers who look for a way into AI that fits them.",
+   "hook": "We are both on the list for the AI for project managers event.",
+   "check": "Choose an event with many attendees from India."
+  },
+  {
+   "name": "Events on agentic AI",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "Agentic AI workshop"
+   ],
+   "why": "A hands on workshop draws people who want to build and not only watch.",
+   "hook": "Are you joining the agentic AI workshop as well?",
+   "check": "Choose an event with many attendees from India."
+  },
+  {
+   "name": "Engineering managers at Cypher",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Engineering Manager",
+    "Cypher",
+    "AI"
+   ],
+   "why": "Cypher is a big AI conference in Bengaluru, so naming it shows real interest.",
+   "hook": "Cypher keeps coming up among engineering managers. Were you there in October?",
+   "check": "Cypher is also a query language and a company name. Check the first page."
+  },
+  {
+   "name": "Senior engineers at DataHack Summit",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Software Engineer",
+    "DataHack Summit"
+   ],
+   "why": "They took time off for an AI conference, which is a strong sign.",
+   "hook": "DataHack Summit on your profile stood out. Which talk stayed with you?"
+  },
+  {
+   "name": "Groups on AI in India",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "Artificial Intelligence",
+    "India"
+   ],
+   "why": "Members in India who joined an AI group want news and contacts in the field.",
+   "hook": "We are in the same AI group for India.",
+   "check": "Join a group with recent posts."
+  },
+  {
+   "name": "Groups on Generative AI",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "Generative AI"
+   ],
+   "why": "They picked this topic by themselves and expect messages about it.",
+   "hook": "Fellow member of the Generative AI group here.",
+   "check": "Join a group with recent posts, then filter members by India."
+  },
+  {
+   "name": "Groups for IT project managers",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "Project Management",
+    "India"
+   ],
+   "why": "Certified managers gather here and ask what comes after classic projects.",
+   "hook": "I am in the IT project managers group too.",
+   "check": "Join a group with recent posts."
+  },
+  {
+   "name": "Groups for software testers",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "Software Testing",
+    "India"
+   ],
+   "why": "Testers discuss automation here and worry about the future of the role.",
+   "hook": "Saw you in the software testing group. AI is a hot topic there.",
+   "check": "Join a group with recent posts."
+  },
+  {
+   "name": "Groups for data science in India",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "Data Science",
+    "India"
+   ],
+   "why": "Many members are IT people who joined to prepare a switch to data and AI.",
+   "hook": "You and I share the data science group for India.",
+   "check": "Join a group with recent posts."
+  },
+  {
+   "name": "Engineers who write transitioning to AI",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Software Engineer",
+    "transitioning to AI"
+   ],
+   "why": "The headline itself says that the change is under way.",
+   "hook": "Transitioning to AI is right there in your profile. What is the hardest part so far?"
+  },
+  {
+   "name": "Technical leads who are AI enthusiasts",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Technical Lead",
+    "AI enthusiast"
+   ],
+   "why": "They want to be seen as AI people but have no AI title yet.",
+   "hook": "You call yourself an AI enthusiast and lead a tech team. Do the two meet at work?"
+  },
+  {
+   "name": "Test engineers who are aspiring data scientists",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Test Engineer",
+    "aspiring data scientist"
+   ],
+   "why": "A written goal in the headline means they are open to help.",
+   "hook": "Aspiring data scientist from a testing background is a brave move."
+  },
+  {
+   "name": "Java developers learning Generative AI",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Java Developer",
+    "learning Generative AI"
+   ],
+   "why": "They say in public that they are learning, which is the step before the switch.",
+   "hook": "How is the generative AI learning going next to Java work?"
+  },
+  {
+   "name": "Delivery managers open to work",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Delivery Manager",
+    "open to work"
+   ],
+   "why": "Senior people between jobs have time and a strong reason to change profile.",
+   "hook": "Saw you are open to work. Delivery managers with AI skill are in a better spot."
+  },
+  {
+   "name": "Project managers open to AI roles",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "IT Project Manager",
+    "open to work",
+    "AI"
+   ],
+   "why": "Looking for a job and naming AI means they target the same roles.",
+   "hook": "You are open to work and mention AI. Are you aiming at AI project roles?"
+  },
+  {
+   "name": "Business analysts who are GenAI enthusiasts",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Analyst",
+    "GenAI enthusiast"
+   ],
+   "why": "Analysts who claim GenAI want AI product or analyst roles.",
+   "hook": "A business analyst who is into GenAI could go a few ways. Which one appeals to you?"
+  },
+  {
+   "name": "Career changers in IT services",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Software Engineer",
+    "career transition"
+   ],
+   "why": "They use the words themselves, so the topic needs no introduction.",
+   "hook": "I read career transition on your profile. Where do you want to land?"
+  },
+  {
+   "name": "Posts that ask for AI course advice",
+   "psychology": "buying_intent",
+   "run_on": "google",
+   "terms": [
+    "AI course",
+    "working professionals"
+   ],
+   "why": "They compare programs in public, so they are close to buying one.",
+   "hook": "Saw your question about AI courses. Did you get a good answer?",
+   "site": "linkedin.com/posts/",
+   "any_of": [
+    "can anyone suggest",
+    "any recommendations",
+    "please suggest"
+   ],
+   "recent_days": 90
+  },
+  {
+   "name": "Posts that ask how to move into AI",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "switch to AI",
+    "advice"
+   ],
+   "why": "A direct question about the switch is the clearest sign of intent.",
+   "hook": "Saw your post on switching to AI. Did you get useful advice?"
+  },
+  {
+   "name": "Technical leads at Infosys",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Technical Lead",
+    "Infosys"
+   ],
+   "why": "Large service firms push AI hard, and leads there feel it in every review.",
+   "hook": "You lead a tech team at Infosys. How much AI has reached your project so far?",
+   "filters": [
+    "Current company: Infosys"
+   ]
+  },
+  {
+   "name": "Project managers at Tata Consultancy Services",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Project Manager",
+    "Tata Consultancy Services"
+   ],
+   "why": "Mid level managers there saw job cuts and want a safer profile.",
+   "hook": "How is the AI push at TCS felt by project managers?",
+   "filters": [
+    "Current company: Tata Consultancy Services"
+   ]
+  },
+  {
+   "name": "Pune test managers at Cognizant",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Test Manager",
+    "Cognizant"
+   ],
+   "why": "A large testing practice meets AI automation, so managers look for options.",
+   "hook": "Testing at Cognizant must look different with AI in the picture.",
+   "location": "Pune"
+  },
+  {
+   "name": "Banking technology architects",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Solution Architect",
+    "Banking"
+   ],
+   "why": "Banks fund AI projects, and architects who know banking can lead them.",
+   "hook": "Banks need architects who understand AI. Is that on your radar?"
+  },
+  {
+   "name": "Senior managers from BITS Pilani",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior Manager",
+    "BITS Pilani"
+   ],
+   "why": "Many IT staff take BITS programmes while they work, so they invest in learning.",
+   "hook": "Saw BITS Pilani on your profile. Did you study there while working?",
+   "filters": [
+    "Industry: IT Services and IT Consulting"
+   ]
+  },
+  {
+   "name": "Telecom delivery managers",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Delivery Manager",
+    "Telecom"
+   ],
+   "why": "They run large programmes in one industry and need a wider profile, which AI gives them.",
+   "hook": "Telecom delivery taught many people how to run large programmes. AI needs that."
+  }
+ ]
+}

@@ -1,0 +1,1261 @@
+{
+ "niche": "I help business coaches get 30 to 40 sales appointments a month using LinkedIn and AI",
+ "niche_type": "professional",
+ "location": "United States",
+ "job_titles": [
+  "Business Coach",
+  "Executive Coach",
+  "Small Business Coach",
+  "Marketing Coach",
+  "Sales Coach",
+  "Business Strategist",
+  "Leadership Coach",
+  "Business Growth Coach",
+  "Business Mentor",
+  "Business Consultant"
+ ],
+ "not_buyers": [
+  "Lead Generation",
+  "LinkedIn Coach",
+  "Appointment Setting",
+  "Sales Funnel",
+  "LinkedIn Trainer"
+ ],
+ "assumptions": [
+  "No location was given, so United States was used.",
+  "Business coaches are read broadly: executive, leadership, sales and marketing coaches who sell to businesses are included."
+ ],
+ "persona": {
+  "who": "Solo business coaches and small coaching firms who sell calls and programs to owners",
+  "wants": "A steady 30 to 40 sales appointments a month",
+  "awareness": "Solution aware: they know LinkedIn brings clients and have tried posting or DMs",
+  "symptoms": [
+   "Call link in the headline",
+   "Relies on referrals",
+   "Posts often, few calls",
+   "Hiring a setter"
+  ],
+  "job_titles": [
+   "Business Coach",
+   "Executive Coach",
+   "Small Business Coach",
+   "Sales Coach",
+   "Leadership Coach",
+   "Marketing Coach",
+   "Business Growth Coach",
+   "Business Strategist",
+   "Business Consultant",
+   "Business Mentor"
+  ]
+ },
+ "skipped": {},
+ "lists": [
+  {
+   "name": "Business Coaches who follow Justin Welsh",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach"
+   ],
+   "why": "Justin Welsh teaches one-person businesses to win clients on LinkedIn, so they already see LinkedIn as a sales channel.",
+   "hook": "Saw that you follow Justin Welsh.",
+   "followers_of": "Justin Welsh",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Business Coaches who follow Alex Hormozi",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach"
+   ],
+   "why": "They study offers and lead generation, so more booked calls is already on their list.",
+   "hook": "You follow Alex Hormozi, so I guess leads and offers are on your mind.",
+   "followers_of": "Alex Hormozi",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Executive Coaches who follow Dorie Clark",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach"
+   ],
+   "why": "Dorie Clark teaches experts to become known, which only pays when it turns into client calls.",
+   "hook": "Saw that you follow Dorie Clark.",
+   "followers_of": "Dorie Clark",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Small Business Coaches who follow Codie Sanchez",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Small Business Coach"
+   ],
+   "why": "Codie Sanchez's readers think about owning and growing small firms, the clients these coaches want.",
+   "hook": "Saw that you follow Codie Sanchez.",
+   "followers_of": "Codie Sanchez",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Marketing Coaches who follow Jasmin Alić",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Marketing Coach"
+   ],
+   "why": "They follow Jasmin Alić to get better at LinkedIn, so they are trying and may lack a system.",
+   "hook": "You follow Jasmin Alić, so LinkedIn clearly matters to you.",
+   "followers_of": "Jasmin Alić",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Sales Coaches who follow Daniel Disney",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Sales Coach"
+   ],
+   "why": "Daniel Disney teaches LinkedIn selling, so these coaches know the method and may want it done with AI.",
+   "hook": "Saw you follow Daniel Disney on LinkedIn selling.",
+   "followers_of": "Daniel Disney",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Executive Coaches who follow Richard van der Blom",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach"
+   ],
+   "why": "People who read LinkedIn reach data are already putting work into the channel.",
+   "hook": "You follow Richard van der Blom, so you probably read those reach reports.",
+   "followers_of": "Richard van der Blom",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Business Strategists who follow Matt Gray",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Strategist"
+   ],
+   "why": "Matt Gray teaches founder-led brands to run on systems, close to an appointment system.",
+   "hook": "Saw that you follow Matt Gray on building systems.",
+   "followers_of": "Matt Gray",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Leadership Coaches who follow John C. Maxwell",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Leadership Coach"
+   ],
+   "why": "Many coaches who follow John C. Maxwell sell to companies and need meetings with leaders.",
+   "hook": "Saw John Maxwell among the people you follow.",
+   "followers_of": "John C. Maxwell",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Business Coaches who follow Lara Acosta",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach"
+   ],
+   "why": "They are building a personal brand on LinkedIn and next need it to produce calls.",
+   "hook": "You follow Lara Acosta, so you are likely building your brand here.",
+   "followers_of": "Lara Acosta",
+   "check": "Confirm the profile you pick in Followers of is the real person."
+  },
+  {
+   "name": "Business Coaches in Forbes Coaches Council",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach",
+    "Forbes Coaches Council"
+   ],
+   "why": "It is a paid membership for visibility, so they spend on being found by clients.",
+   "hook": "Saw you are part of Forbes Coaches Council."
+  },
+  {
+   "name": "Small Business Coaches in BNI",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Small Business Coach",
+    "BNI"
+   ],
+   "why": "They give time every week to referrals, so new clients are a live goal.",
+   "hook": "Noticed BNI on your profile.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Executive Coaches in International Coaching Federation",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "International Coaching Federation"
+   ],
+   "why": "Members treat coaching as a career and need a steady client flow.",
+   "hook": "Saw your International Coaching Federation membership."
+  },
+  {
+   "name": "Executive Coaches in Vistage",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "Vistage"
+   ],
+   "why": "Vistage chairs have to fill a peer group with CEOs, which means constant outreach.",
+   "hook": "Saw Vistage on your profile."
+  },
+  {
+   "name": "Small Business Coaches in SCORE Mentor",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Small Business Coach",
+    "SCORE Mentor"
+   ],
+   "why": "They mentor small firms for free and often want paid clients of the same kind.",
+   "hook": "Saw that you give time as a SCORE mentor.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Small Business Coaches in Chamber of Commerce",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Small Business Coach",
+    "Chamber of Commerce"
+   ],
+   "why": "They look for clients through local networking, which does not scale like LinkedIn.",
+   "hook": "Saw your Chamber of Commerce work.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Leadership Coaches in Maxwell Leadership",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Leadership Coach",
+    "Maxwell Leadership"
+   ],
+   "why": "Certified members bought a program and now have to find their own clients.",
+   "hook": "Saw you are with Maxwell Leadership.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Business Growth Coaches in Entrepreneurs' Organization",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Growth Coach",
+    "Entrepreneurs' Organization"
+   ],
+   "why": "They sit among founders and know what a good client is worth.",
+   "hook": "Noticed Entrepreneurs Organization on your profile.",
+   "check": "Not confirmed by web search: check the name is current and gives results. Members may also write EO, compare both."
+  },
+  {
+   "name": "Business Mentors in WABC",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Mentor",
+    "WABC"
+   ],
+   "why": "Members of the business coaching association sell to companies, not to consumers.",
+   "hook": "Saw WABC on your profile.",
+   "check": "Small association, the list may be short."
+  },
+  {
+   "name": "Leadership Coaches in Toastmasters",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Leadership Coach",
+    "Toastmasters"
+   ],
+   "why": "They work on speaking to win trust and are open to being visible.",
+   "hook": "Saw Toastmasters on your profile.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Leadership Coaches with PCC",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Leadership Coach",
+    "PCC"
+   ],
+   "why": "The PCC takes hundreds of paid coaching hours, so this is a working practice.",
+   "hook": "Congrats on the PCC, that takes real hours."
+  },
+  {
+   "name": "Executive Coaches with MCC",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "MCC"
+   ],
+   "why": "The highest ICF level. They charge well, so one extra client pays for the service.",
+   "hook": "Not many reach MCC, respect."
+  },
+  {
+   "name": "Executive Coaches with ACC",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "ACC"
+   ],
+   "why": "Newer certified coaches have the skill and are now looking for clients.",
+   "hook": "Saw you earned your ACC."
+  },
+  {
+   "name": "Business Coaches with EOS Implementer",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach",
+    "EOS Implementer"
+   ],
+   "why": "They run a high fee method and must fill their own pipeline of leadership teams.",
+   "hook": "Saw you are an EOS Implementer."
+  },
+  {
+   "name": "Business Growth Coaches with Scaling Up",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Growth Coach",
+    "Scaling Up"
+   ],
+   "why": "Scaling Up coaches sell to growing firms, where each deal is large.",
+   "hook": "Noticed your Scaling Up work."
+  },
+  {
+   "name": "Business Coaches with ActionCOACH",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach",
+    "ActionCOACH"
+   ],
+   "why": "Franchise owners paid to start and need client meetings to earn it back.",
+   "hook": "Saw you run an ActionCOACH practice.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Small Business Coaches with FocalPoint",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Small Business Coach",
+    "FocalPoint"
+   ],
+   "why": "FocalPoint coaches bought a franchise and have to book their own calls.",
+   "hook": "Saw you coach with FocalPoint."
+  },
+  {
+   "name": "Executive Coaches with Stakeholder Centered Coaching",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "Stakeholder Centered Coaching"
+   ],
+   "why": "They paid for the Marshall Goldsmith method and sell to companies.",
+   "hook": "Saw your Stakeholder Centered Coaching certification."
+  },
+  {
+   "name": "Sales Coaches with TEDx Speaker",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Sales Coach",
+    "TEDx Speaker"
+   ],
+   "why": "They have the authority already, and calls are the missing half.",
+   "hook": "Your TEDx talk caught my eye."
+  },
+  {
+   "name": "Marketing Coaches with Author",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Marketing Coach",
+    "Author"
+   ],
+   "why": "A book brings trust but few calls unless there is outreach behind it.",
+   "hook": "Saw that you are an author as well as a coach."
+  },
+  {
+   "name": "Marketing Coaches with StoryBrand",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Marketing Coach",
+    "StoryBrand"
+   ],
+   "why": "StoryBrand guides invested in their message and now need people to hear it.",
+   "hook": "Saw StoryBrand on your profile.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Business Consultants with Profit First Professional",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Consultant",
+    "Profit First Professional"
+   ],
+   "why": "A paid certification for advisers who sell to owners of small firms.",
+   "hook": "Saw you are a Profit First Professional.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Business coach profiles with a booking link",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Business Coach",
+    "Book a call",
+    "United States"
+   ],
+   "why": "They ask for calls in the profile itself, so calls are how they sell.",
+   "hook": "Saw the call link on your profile.",
+   "site": "linkedin.com/in/"
+  },
+  {
+   "name": "Business coach profiles with a free call",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Business Coach",
+    "United States"
+   ],
+   "why": "A free first call is their sales step, and it only works when enough are booked.",
+   "hook": "Saw that you offer a free first call.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "discovery call",
+    "strategy call",
+    "clarity call"
+   ]
+  },
+  {
+   "name": "Business coaches who help owners scale",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Business Coach",
+    "I help",
+    "business owners"
+   ],
+   "why": "They have a clear niche line, so outreach can start at once.",
+   "hook": "Your headline says clearly who you help, that is rare.",
+   "site": "linkedin.com/in/"
+  },
+  {
+   "name": "Coaches for six and seven figure firms",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Business Coach"
+   ],
+   "why": "Their clients can pay, so each appointment is worth a lot.",
+   "hook": "Saw you work with firms at the six and seven figure stage.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "7-figure",
+    "six-figure",
+    "seven-figure",
+    "6-figure"
+   ]
+  },
+  {
+   "name": "Fractional leaders who also coach",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Business Coach"
+   ],
+   "why": "They sell their own time at a high price and always need the next client.",
+   "hook": "Saw that you mix fractional work with coaching.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "Fractional COO",
+    "Fractional CEO",
+    "Fractional CMO"
+   ]
+  },
+  {
+   "name": "Podcast hosts who coach owners",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Business Coach",
+    "Podcast Host"
+   ],
+   "why": "They work hard on reach and need a way to turn it into calls.",
+   "hook": "Saw that you host a podcast next to your coaching.",
+   "site": "linkedin.com/in/"
+  },
+  {
+   "name": "Group program coaches",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Business Coach"
+   ],
+   "why": "Groups and masterminds have seats to fill at each start.",
+   "hook": "Saw that you run a group program.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "mastermind",
+    "group coaching",
+    "cohort"
+   ]
+  },
+  {
+   "name": "Coaches posting about open spots",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "coaching"
+   ],
+   "why": "Open spots mean they want clients this month.",
+   "hook": "Saw your post about open coaching spots.",
+   "site": "linkedin.com/posts/",
+   "any_of": [
+    "spots left",
+    "two spots open",
+    "1:1 spots"
+   ],
+   "recent_days": 60
+  },
+  {
+   "name": "Coaches posting about discovery calls",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "discovery calls",
+    "coach"
+   ],
+   "why": "They think about calls enough to write about them.",
+   "hook": "Read your post about discovery calls.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60
+  },
+  {
+   "name": "Coaches who just started a practice",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "my coaching business"
+   ],
+   "why": "A new practice has no referral base yet, so it needs outbound.",
+   "hook": "Saw you just opened your coaching business, congrats.",
+   "site": "linkedin.com/posts/",
+   "any_of": [
+    "just launched",
+    "officially launched",
+    "excited to announce"
+   ],
+   "recent_days": 90
+  },
+  {
+   "name": "Coaches writing about their own pipeline",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "as a business coach"
+   ],
+   "why": "They write as the coach, not as a seller of leads, about where their clients come from.",
+   "hook": "Read your post on where your clients come from.",
+   "site": "linkedin.com/posts/",
+   "any_of": [
+    "my pipeline",
+    "my calendar",
+    "new clients"
+   ],
+   "recent_days": 60
+  },
+  {
+   "name": "Coaches who left a job to coach",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "left corporate",
+    "business coach"
+   ],
+   "why": "They live from coaching now and need clients to replace a salary.",
+   "hook": "Your move from corporate to coaching is a good story.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "Noomii business coaches in Texas",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Business Coach",
+    "Texas"
+   ],
+   "why": "They listed themselves in a directory to get clients, so they are looking.",
+   "hook": "Found you on Noomii.",
+   "site": "noomii.com"
+  },
+  {
+   "name": "Noomii business coaches in California",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Business Coach",
+    "California"
+   ],
+   "why": "A directory listing waits for clients, and many who list want something more active.",
+   "hook": "Came across your Noomii profile.",
+   "site": "noomii.com"
+  },
+  {
+   "name": "Thumbtack business coaches",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "business coach",
+    "free consultation"
+   ],
+   "why": "Thumbtack charges for leads, so they already pay to meet prospects.",
+   "hook": "Found your coaching page on Thumbtack.",
+   "site": "thumbtack.com"
+  },
+  {
+   "name": "Certified EOS Implementers",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Certified",
+    "United States"
+   ],
+   "why": "The public directory lists working implementers who sell high fee sessions.",
+   "hook": "Found you in the EOS Implementer directory.",
+   "site": "eosworldwide.com/implementer",
+   "check": "The directory shows few names in text, so you may need to open each entry."
+  },
+  {
+   "name": "Clutch executive coaching firms",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "executive coaching",
+    "United States"
+   ],
+   "why": "Firms on Clutch collect reviews to win business clients.",
+   "hook": "Saw your firm on Clutch.",
+   "site": "clutch.co"
+  },
+  {
+   "name": "Calendly pages of business coaches",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "business coach"
+   ],
+   "why": "They have a calendar ready, it just needs more bookings.",
+   "hook": "Saw that you take calls through Calendly.",
+   "site": "calendly.com",
+   "any_of": [
+    "discovery call",
+    "strategy session",
+    "free consultation"
+   ],
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Topmate business coaches",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "business coach"
+   ],
+   "why": "They sell sessions by the hour on a public page and need traffic to it.",
+   "hook": "Saw your Topmate page.",
+   "site": "topmate.io",
+   "check": "Topmate is used a lot in India, check the location before you write."
+  },
+  {
+   "name": "Coaches with their own podcast",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "business coach",
+    "hosted by"
+   ],
+   "why": "A show takes weekly work and most hosts want it to bring calls.",
+   "hook": "Came across your podcast.",
+   "site": "podcasts.apple.com",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Business coaches on Google Maps, Austin",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "business coach"
+   ],
+   "why": "They set up a local profile to be found by owners nearby.",
+   "hook": "Found your coaching practice on Google Maps.",
+   "location": "Austin, Texas"
+  },
+  {
+   "name": "Business coaches on MentorCruise",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "business coach"
+   ],
+   "why": "They pay a share of fees to a platform to get clients.",
+   "hook": "Saw your MentorCruise profile.",
+   "site": "mentorcruise.com",
+   "check": "Not limited to the United States, check the location."
+  },
+  {
+   "name": "Comments on Justin Welsh client posts",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "Justin Welsh",
+    "clients"
+   ],
+   "why": "Solo experts read these posts to get clients. The people who like and comment are the list.",
+   "hook": "Saw your comment under the Justin Welsh post about clients."
+  },
+  {
+   "name": "Comments on Alex Hormozi lead posts",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "Alex Hormozi",
+    "leads"
+   ],
+   "why": "Owners and coaches answer Alex Hormozi's lead posts with their own problems. The people who like and comment are the list.",
+   "hook": "Saw your comment on the Alex Hormozi post about leads."
+  },
+  {
+   "name": "Comments on Jasmin Alić profile posts",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "Jasmin Alić",
+    "profile"
+   ],
+   "why": "Coaches ask Jasmin Alić for profile help in public. The people who like and comment are the list.",
+   "hook": "Saw your question under Jasmin Alić's profile post."
+  },
+  {
+   "name": "Popular posts by Matt Gray on systems",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "Matt Gray",
+    "system"
+   ],
+   "why": "Matt Gray's readers want growth that does not rest on daily effort. The people who like and comment are the list.",
+   "hook": "Saw you under the Matt Gray post on systems.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60
+  },
+  {
+   "name": "Popular posts by Richard van der Blom",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "Richard van der Blom",
+    "algorithm"
+   ],
+   "why": "People who comment on reach data are active and want results from it. The people who like and comment are the list.",
+   "hook": "Saw your comment on the LinkedIn algorithm report.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "Coaches sharing a client win",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "my client",
+    "business coach",
+    "revenue"
+   ],
+   "why": "A public win shows that the coaching works and that they want more like it.",
+   "hook": "Great result for your client."
+  },
+  {
+   "name": "Coaches on feast or famine months",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "feast or famine",
+    "coaches"
+   ],
+   "why": "It names the problem that a steady flow of calls solves.",
+   "hook": "Your post on feast or famine months was honest."
+  },
+  {
+   "name": "Coaches who depend on referrals",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "referrals",
+    "coaching business"
+   ],
+   "why": "They see that referrals alone are not steady.",
+   "hook": "Read your post about referrals."
+  },
+  {
+   "name": "Coaches who win clients at networking events",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "as a business coach",
+    "networking event"
+   ],
+   "why": "They spend evenings on networking, which is slow next to booked calls.",
+   "hook": "Read your post about the networking event.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60
+  },
+  {
+   "name": "Coaches testing AI in the practice",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "AI",
+    "coaching business",
+    "clients"
+   ],
+   "why": "They already try AI in the business, so AI for appointments is a short step.",
+   "hook": "Liked your post on using AI in your coaching business.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60
+  },
+  {
+   "name": "Business Coaches who trained with iPEC",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach",
+    "iPEC"
+   ],
+   "why": "They paid close to 10,000 dollars to train and need clients to earn it back.",
+   "hook": "Saw that you trained with iPEC."
+  },
+  {
+   "name": "Executive Coaches who trained with Coach U",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "Coach U"
+   ],
+   "why": "A long paid training, and the client side is mostly left to the coach.",
+   "hook": "Saw Coach U in your background."
+  },
+  {
+   "name": "Executive Coaches who trained with Co-Active",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "Co-Active"
+   ],
+   "why": "Co-Active coaches put time and money into the craft, less into sales.",
+   "hook": "Saw you are Co-Active trained.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Leadership Coaches who trained with Mindvalley",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Leadership Coach",
+    "Mindvalley"
+   ],
+   "why": "They buy online programs, so they are used to paying for growth.",
+   "hook": "Saw the Mindvalley certification."
+  },
+  {
+   "name": "Business Coaches who trained with Center for Executive Coaching",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach",
+    "Center for Executive Coaching"
+   ],
+   "why": "A paid program for coaches who sell to companies, where one client is worth a lot.",
+   "hook": "Saw the Center for Executive Coaching on your profile.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Marketing Coaches who trained with HubSpot Academy",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Marketing Coach",
+    "HubSpot Academy"
+   ],
+   "why": "They studied marketing on their own, so they know what a lead is.",
+   "hook": "Saw your HubSpot Academy certificate.",
+   "check": "Not confirmed by web search: check the name is current and gives results."
+  },
+  {
+   "name": "Events on getting coaching clients",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "coaching clients"
+   ],
+   "why": "Someone who signs up for this topic wants clients now.",
+   "hook": "Saw we are both going to the event on getting coaching clients."
+  },
+  {
+   "name": "Events on growing a coaching business",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "grow your coaching business"
+   ],
+   "why": "Only coaches sign up for this, and growth is why they come.",
+   "hook": "Saw you on the list for the coaching business event."
+  },
+  {
+   "name": "Events for business coaches",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "business coaches"
+   ],
+   "why": "The title names the buyer, so most attendees fit.",
+   "hook": "Saw you at the business coaches event."
+  },
+  {
+   "name": "Coaches who name ICF Converge",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "ICF Converge"
+   ],
+   "why": "They travel to the main coaching conference, so the practice has a budget.",
+   "hook": "Saw ICF Converge on your profile.",
+   "check": "Few people put an event in a profile, the list may be short."
+  },
+  {
+   "name": "Posts about ICF Converge",
+   "psychology": "linkedin_events",
+   "run_on": "google",
+   "terms": [
+    "ICF Converge",
+    "coach"
+   ],
+   "why": "People who post from the event are active on LinkedIn and invest in the practice.",
+   "hook": "Saw your ICF Converge post.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 180
+  },
+  {
+   "name": "Groups for business coaches",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "business coach"
+   ],
+   "why": "Members joined to meet peers and find work.",
+   "hook": "We are both in the business coach group.",
+   "check": "Pick a group with recent posts, many are quiet."
+  },
+  {
+   "name": "Groups on executive coaching",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "executive coaching"
+   ],
+   "why": "Members sell to companies at higher fees.",
+   "hook": "Saw you in the executive coaching group.",
+   "check": "Pick a group with recent posts, many are quiet."
+  },
+  {
+   "name": "Groups for coaches and consultants",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "coaches and consultants"
+   ],
+   "why": "Mixed groups where people ask how to get clients.",
+   "hook": "Fellow member of the coaches and consultants group here.",
+   "check": "Pick a group with recent posts, many are quiet."
+  },
+  {
+   "name": "Groups for small business coaching",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "small business coaching"
+   ],
+   "why": "Members serve owners and need many calls because fees are smaller.",
+   "hook": "Saw you in the small business coaching group.",
+   "check": "Pick a group with recent posts, many are quiet."
+  },
+  {
+   "name": "Groups of the International Coaching Federation",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "International Coaching Federation"
+   ],
+   "why": "Chapter groups hold trained coaches in one city.",
+   "hook": "Saw you in the ICF group.",
+   "check": "Pick a group with recent posts, many are quiet."
+  },
+  {
+   "name": "Business coaches with Book a call in the headline",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach",
+    "Book a call"
+   ],
+   "why": "They ask every visitor for a call, which shows that calls are the goal.",
+   "hook": "Saw the invitation to book a call in your headline."
+  },
+  {
+   "name": "Sales Coaches who say DM me",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Sales Coach",
+    "DM me"
+   ],
+   "why": "They want messages and are open to a chat.",
+   "hook": "Your profile says to DM you, so here I am."
+  },
+  {
+   "name": "Coaches taking new clients",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "accepting new clients"
+   ],
+   "why": "They say in public that they have room for clients.",
+   "hook": "Saw that you are taking new clients."
+  },
+  {
+   "name": "Growth coaches with a free session",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Growth Coach",
+    "free strategy session"
+   ],
+   "why": "They give away time to start sales talks and need the right people in them.",
+   "hook": "Saw your free strategy session."
+  },
+  {
+   "name": "Full time coaches who own the practice",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach",
+    "Founder",
+    "Coaching LLC"
+   ],
+   "why": "A registered company means that coaching is the main income.",
+   "hook": "Saw that you run your own coaching company."
+  },
+  {
+   "name": "Coaches who ask for recommendations",
+   "psychology": "buying_intent",
+   "run_on": "google",
+   "terms": [
+    "looking for recommendations",
+    "my coaching business"
+   ],
+   "why": "They ask in public for help with the business, so they are ready to buy something.",
+   "hook": "Saw you asked for recommendations for your coaching business.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60
+  },
+  {
+   "name": "Coaches with room for new clients",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "business coach",
+    "room for two new clients"
+   ],
+   "why": "They say how many clients they want right now.",
+   "hook": "Saw that you have room for new clients."
+  },
+  {
+   "name": "Coaches opening a new program",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "enrollment is open",
+    "coaching program"
+   ],
+   "why": "Seats have to be filled by a date.",
+   "hook": "Saw that enrollment for your program is open."
+  },
+  {
+   "name": "Coaching firms hiring an appointment setter",
+   "psychology": "hiring",
+   "run_on": "linkedin_jobs",
+   "terms": [
+    "appointment setter",
+    "coaching"
+   ],
+   "why": "They are about to pay a salary for the same result.",
+   "hook": "Saw that you are hiring an appointment setter."
+  },
+  {
+   "name": "Coaching firms hiring a sales closer",
+   "psychology": "hiring",
+   "run_on": "linkedin_jobs",
+   "terms": [
+    "high ticket closer",
+    "coaching"
+   ],
+   "why": "A closer needs booked calls from the first day.",
+   "hook": "Saw that you are looking for a closer."
+  },
+  {
+   "name": "Coaching firms hiring on OnlineJobs",
+   "psychology": "hiring",
+   "run_on": "google",
+   "terms": [
+    "appointment setter",
+    "coaching business"
+   ],
+   "why": "They look for a low cost setter, so AI outreach is a fair comparison.",
+   "hook": "Saw your setter job on OnlineJobs.",
+   "site": "onlinejobs.ph"
+  },
+  {
+   "name": "Coaches posting that they need a setter",
+   "psychology": "hiring",
+   "run_on": "google",
+   "terms": [
+    "hiring",
+    "appointment setter",
+    "coaching"
+   ],
+   "why": "The coach often writes the job post, so you reach the buyer directly.",
+   "hook": "Saw your post about hiring a setter.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60
+  },
+  {
+   "name": "Coaches looking for a LinkedIn assistant",
+   "psychology": "hiring",
+   "run_on": "google",
+   "terms": [
+    "virtual assistant",
+    "LinkedIn outreach",
+    "coach"
+   ],
+   "why": "They want outreach off their plate already.",
+   "hook": "Saw you want help with LinkedIn outreach.",
+   "site": "upwork.com"
+  },
+  {
+   "name": "Business Growth Coaches who say they are hiring",
+   "psychology": "hiring",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Growth Coach",
+    "hiring"
+   ],
+   "why": "A coach with a growing team has money and a target.",
+   "hook": "Saw that your team is growing."
+  },
+  {
+   "name": "Small Business Coaches, Construction",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Small Business Coach",
+    "Construction"
+   ],
+   "why": "Trade owners have large jobs, so one new client pays well.",
+   "hook": "Saw that you coach construction owners."
+  },
+  {
+   "name": "Business Mentores, Real Estate",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Mentor",
+    "Real Estate"
+   ],
+   "why": "Agents and brokers buy coaching often, so the coach needs volume.",
+   "hook": "Saw your work with real estate people."
+  },
+  {
+   "name": "Business Coaches, Dental",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Business Coach",
+    "Dental"
+   ],
+   "why": "Practice owners are easy to find and target with a clear message.",
+   "hook": "Saw that you coach dental practices."
+  },
+  {
+   "name": "Sales Coaches, SaaS",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Sales Coach",
+    "SaaS"
+   ],
+   "why": "SaaS founders are on LinkedIn every day, which makes outreach work.",
+   "hook": "Saw that you coach SaaS founders."
+  },
+  {
+   "name": "Executive Coaches, McKinsey",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "McKinsey"
+   ],
+   "why": "Former consultants know the value of a pipeline and charge high fees.",
+   "hook": "Saw your McKinsey background."
+  },
+  {
+   "name": "Executive Coaches, Columbia University",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Executive Coach",
+    "Columbia University"
+   ],
+   "why": "Columbia runs a known coaching program and its graduates sell to companies.",
+   "hook": "Saw Columbia University on your profile."
+  }
+ ]
+}

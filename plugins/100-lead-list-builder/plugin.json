@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "100-lead-list-builder",
+  "version": "1.0.0",
+  "description": "One niche statement in, a spreadsheet of 100 LinkedIn and Google Boolean lead lists out.",
+  "author": { "name": "Growthat Media" },
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "100 Lead List Builder",
+        "shortDescription": "One niche statement in, 100 lead lists out",
+        "longDescription": "Builds 100 LinkedIn and Google Boolean searches for your niche, each with its link, filters, reason and opening line, and saves them as a spreadsheet.",
+        "category": "Productivity",
+        "capabilities": ["skills"],
+        "defaultPrompt": ["Build 100 lead lists. My niche statement: I help [who] get [result] through [how]."],
+        "developerName": "Growthat Media"
+      }
+    }
+  }
+}

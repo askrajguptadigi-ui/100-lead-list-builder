@@ -1,0 +1,8 @@
+{
+  "name": "100-lead-list-builder",
+  "version": "1.0.0",
+  "description": "One niche statement in, a spreadsheet of 100 LinkedIn and Google Boolean lead lists out.",
+  "author": { "name": "Growthat Media" },
+  "license": "MIT",
+  "keywords": ["lead generation", "linkedin", "boolean search", "prospecting"]
+}

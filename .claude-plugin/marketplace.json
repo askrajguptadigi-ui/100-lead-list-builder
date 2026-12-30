@@ -1,0 +1,12 @@
+{
+  "name": "growthat-lead-lists",
+  "owner": { "name": "Growthat Media" },
+  "metadata": { "description": "Turn one niche statement into 100 lead lists." },
+  "plugins": [
+    {
+      "name": "100-lead-list-builder",
+      "source": "./plugins/100-lead-list-builder",
+      "description": "One niche statement in, a spreadsheet of 100 LinkedIn and Google Boolean lead lists out."
+    }
+  ]
+}

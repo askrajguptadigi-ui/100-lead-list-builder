@@ -1,0 +1,1492 @@
+{
+ "niche": "I help HR directors at manufacturing companies in the UK cut frontline staff turnover by 30% in 6 months.",
+ "niche_type": "professional",
+ "location": "United Kingdom",
+ "job_titles": [
+  "HR Director",
+  "Head of HR",
+  "People Director",
+  "Head of People",
+  "HR Manager",
+  "Site HR Manager",
+  "Senior HR Manager",
+  "HR Business Partner",
+  "Chief People Officer",
+  "Group HR Director",
+  "Operations Director"
+ ],
+ "not_buyers": [
+  "HR Consultant",
+  "Fractional HR",
+  "Interim HR",
+  "Recruitment Consultant",
+  "Executive Search",
+  "HR Software",
+  "Leadership Coach"
+ ],
+ "assumptions": [
+  "You sell to HR directors, so most lists aim at them. Heads of HR, people directors, site HR managers and one operations director list are included because they hold the same job or share the budget.",
+  "Frontline staff was read as shop floor and production staff.",
+  "You were taken to be outside the client company, as a consultant or service provider."
+ ],
+ "persona": {
+  "who": "HR directors and heads of HR at UK manufacturers with shift based production sites",
+  "wants": "Fewer shop floor leavers, with a number to show the board within two quarters",
+  "symptoms": [
+   "The same operator jobs are advertised again and again",
+   "New starters leave in the first 90 days",
+   "Agency and overtime costs rise"
+  ],
+  "influencers": [
+   "Christopher Rainey",
+   "David Green",
+   "Perry Timms",
+   "Lucy Adams",
+   "Lynda Gratton",
+   "Steve Ware"
+  ],
+  "communities": [
+   "CIPD HR Leaders Network",
+   "Make UK",
+   "Food and Drink Federation Employment and Skills Forum",
+   "SMMT"
+  ],
+  "events": [
+   "CIPD Festival of Work, 9 and 10 June 2027, ExCeL London",
+   "CIPD Annual Conference, November, Manchester",
+   "HR Leadership Summit, London",
+   "HR Technologies UK, London"
+  ]
+ },
+ "skipped": {},
+ "lists": [
+  {
+   "name": "HR Director who follows Christopher Rainey",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director"
+   ],
+   "why": "Christopher Rainey hosts the HR Leaders podcast and talks about keeping talent, so followers already treat retention as fixable.",
+   "hook": "Saw that you follow Christopher Rainey. Is keeping people on the shop floor on your list this year?",
+   "followers_of": "Christopher Rainey",
+   "location": "United Kingdom",
+   "filters": [
+    "Industry: Manufacturing"
+   ],
+   "check": "Follower count is from a public ranking page, not seen on LinkedIn. Confirm the name shows in the Followers of filter."
+  },
+  {
+   "name": "Head of HR who follows Christopher Rainey",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of HR"
+   ],
+   "why": "Heads of HR often run the retention project that the board asks for, and Christopher Rainey covers it with senior HR guests.",
+   "hook": "Noticed you follow Christopher Rainey's HR Leaders work. Do you look after factory teams?",
+   "followers_of": "Christopher Rainey",
+   "location": "United Kingdom",
+   "filters": [
+    "Industry: Manufacturing"
+   ],
+   "check": "Follower count is from a public ranking page, not seen on LinkedIn. Confirm the name shows in the Followers of filter."
+  },
+  {
+   "name": "People Director who follows David Green",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "People Director"
+   ],
+   "why": "David Green teaches people analytics, so followers measure leavers and want the number to move.",
+   "hook": "Saw that you follow David Green on people analytics. Do you track leavers by shift or by line?",
+   "followers_of": "David Green",
+   "location": "United Kingdom",
+   "filters": [
+    "Industry: Manufacturing"
+   ],
+   "check": "Follower count is from a public ranking page, not seen on LinkedIn. Confirm the name shows in the Followers of filter."
+  },
+  {
+   "name": "HR Director who follows David Green",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director"
+   ],
+   "why": "An HR director who follows people analytics can show the board what turnover costs.",
+   "hook": "Saw you follow David Green. How do you put a cost on each shop floor leaver?",
+   "followers_of": "David Green",
+   "location": "United Kingdom",
+   "filters": [
+    "Industry: Manufacturing"
+   ],
+   "check": "Follower count is from a public ranking page, not seen on LinkedIn. Confirm the name shows in the Followers of filter."
+  },
+  {
+   "name": "Head of People who follows Perry Timms",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of People"
+   ],
+   "why": "Perry Timms writes about new ways of working, which attracts people leaders who are open to changing how a site runs.",
+   "hook": "Saw that you follow Perry Timms. Have any of those ideas made it to the shop floor?",
+   "followers_of": "Perry Timms",
+   "location": "United Kingdom",
+   "filters": [
+    "Industry: Manufacturing"
+   ],
+   "check": "Follower count is from a public ranking page, not seen on LinkedIn. Confirm the name shows in the Followers of filter."
+  },
+  {
+   "name": "HR Manager who follows Lucy Adams",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Manager"
+   ],
+   "why": "A former HR director who challenges old HR habits. Followers want methods that work.",
+   "hook": "Noticed you follow Lucy Adams. Which old HR habit would you drop first on a factory site?",
+   "followers_of": "Lucy Adams",
+   "location": "United Kingdom",
+   "filters": [
+    "Industry: Manufacturing"
+   ],
+   "check": "Seen on a UK HR ranking page without a follower count. Confirm the name and following on LinkedIn."
+  },
+  {
+   "name": "Chief People Officer who follows Lynda Gratton",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Chief People Officer"
+   ],
+   "why": "Lynda Gratton teaches future of work at London Business School, and senior people leaders follow them.",
+   "hook": "Saw that you follow Lynda Gratton. How does the future of work look for your shift teams?",
+   "followers_of": "Lynda Gratton",
+   "location": "United Kingdom",
+   "filters": [
+    "Industry: Manufacturing"
+   ],
+   "check": "Follower count is from a public ranking page, not seen on LinkedIn. Confirm the name shows in the Followers of filter."
+  },
+  {
+   "name": "HR Business Partner who follows Steve Ware",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Business Partner"
+   ],
+   "why": "Steve Ware works with HR leaders on wellbeing and retention, so the follower is already on this topic.",
+   "hook": "Noticed you follow Steve Ware on keeping people well. Is that part of your work with operations?",
+   "followers_of": "Steve Ware",
+   "location": "United Kingdom",
+   "filters": [
+    "Industry: Manufacturing"
+   ],
+   "check": "Follower count is from a public ranking page, not seen on LinkedIn. Confirm the name shows in the Followers of filter."
+  },
+  {
+   "name": "Group HR Director who follows Perry Timms",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Group HR Director"
+   ],
+   "why": "Group directors who follow Perry Timms compare sites and sponsor change across all of them.",
+   "hook": "Saw you follow Perry Timms. Do some of your sites keep people far longer than others?",
+   "followers_of": "Perry Timms",
+   "location": "United Kingdom",
+   "filters": [
+    "Industry: Manufacturing"
+   ],
+   "check": "Follower count is from a public ranking page, not seen on LinkedIn. Confirm the name shows in the Followers of filter."
+  },
+  {
+   "name": "HR Director: Make UK",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "Make UK"
+   ],
+   "why": "Make UK is the manufacturers' organisation, so this HR director works in or close to manufacturing.",
+   "hook": "Saw Make UK on your profile. How is keeping operators going at your sites?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Manager: Make UK",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Manager",
+    "Make UK"
+   ],
+   "why": "HR managers who name Make UK handle factory staff issues every week.",
+   "hook": "Noticed Make UK on your profile. Are leavers mostly in the first 90 days for you?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Director: HR Leaders Network",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "HR Leaders Network"
+   ],
+   "why": "This CIPD network is for the most senior HR person in an organisation.",
+   "hook": "Saw the HR Leaders Network on your profile. Does frontline retention come up there?",
+   "check": "Few people may name this network on a profile. If the list is empty, drop the Industry filter.",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Head of HR: Food and Drink Federation",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of HR",
+    "Food and Drink Federation"
+   ],
+   "why": "The federation runs a forum for HR leads in food and drink, a sector with many shift workers.",
+   "hook": "Saw the Food and Drink Federation on your profile. How hard is it to keep line operators right now?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Director: SMMT",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "SMMT"
+   ],
+   "why": "SMMT is the UK motor industry body, so this points to car and parts makers.",
+   "hook": "Noticed SMMT on your profile. How are you keeping skilled people on the line?",
+   "check": "Confirm people write SMMT in HR profiles. If it is empty, use automotive as the word.",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "People Director: EEF",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "People Director",
+    "EEF"
+   ],
+   "why": "EEF was the old name of Make UK, and long serving factory HR leaders still have it on their profile.",
+   "hook": "Saw EEF on your profile, so you have seen manufacturing HR for a while. What has changed most in why people leave?",
+   "check": "EEF is the former name of Make UK. Some results will be past roles.",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Senior HR Manager: CIPD committee",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior HR Manager",
+    "CIPD committee"
+   ],
+   "why": "Branch volunteers give their own time to better HR practice and know many peers.",
+   "hook": "Saw your CIPD committee work. Does retention on factory sites come up at branch events?",
+   "check": "The two words may be written as branch committee or committee member. Widen if empty.",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Business Partner: Women in Manufacturing",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Business Partner",
+    "Women in Manufacturing"
+   ],
+   "why": "They care about keeping people in the sector, not only hiring them.",
+   "hook": "Saw Women in Manufacturing on your profile. What helps people stay on site where you work?",
+   "check": "Several groups use this name. Confirm the UK one before you mention it.",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Head of People: Made in Britain",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of People",
+    "Made in Britain"
+   ],
+   "why": "Made in Britain is a mark for British manufacturers, so the employer makes things here.",
+   "hook": "Saw the Made in Britain link on your profile. How is your production team holding together?",
+   "check": "Confirm the Made in Britain organisation is what the profile refers to.",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Director: Chemical Industries Association",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "Chemical Industries Association"
+   ],
+   "why": "Chemical plants run on trained operators, and each leaver is slow and costly to replace.",
+   "hook": "Saw the Chemical Industries Association on your profile. How long does it take to replace a trained operator?",
+   "check": "Confirm the association is still active and named on HR profiles.",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Director: Chartered FCIPD",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "Chartered FCIPD"
+   ],
+   "why": "Chartered Fellow is the top CIPD grade, held by senior HR leaders who invest in their craft.",
+   "hook": "Saw the Chartered FCIPD on your profile. Is shop floor turnover something you own directly?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Head of HR: FCIPD",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of HR",
+    "FCIPD"
+   ],
+   "why": "A CIPD Fellow leading HR usually has the budget and the trust to fix turnover.",
+   "hook": "Noticed the FCIPD on your profile. What is your target for frontline leavers this year?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Manager: MCIPD",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Manager",
+    "MCIPD"
+   ],
+   "why": "Chartered members in manufacturing are close to the daily leaver numbers.",
+   "hook": "Saw the MCIPD after your name. Do you get to see why people leave in their first months?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Site HR Manager: CIPD",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Site HR Manager",
+    "CIPD"
+   ],
+   "why": "A qualified HR manager on one site feels each resignation the same week.",
+   "hook": "Saw that you run HR on site and hold a CIPD qualification. Which shift is hardest to keep staffed?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "People Director: Top Employer",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "People Director",
+    "Top Employer"
+   ],
+   "why": "They worked for the Top Employers badge, so they care about being a place people stay.",
+   "hook": "Saw Top Employer on your profile. Does that show up in shop floor retention too?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Director: Great Place to Work",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "Great Place to Work"
+   ],
+   "why": "They run a staff survey each year, so they already have data on why people leave.",
+   "hook": "Noticed Great Place to Work on your profile. Do frontline teams score the same as the office?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Head of People: Investors in People",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of People",
+    "Investors in People"
+   ],
+   "why": "This UK standard needs real effort from HR, which shows a budget for people work.",
+   "hook": "Saw Investors in People on your profile. Did it change how long people stay on the shop floor?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Business Partner: Lean Six Sigma",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Business Partner",
+    "Lean Six Sigma"
+   ],
+   "why": "An HR partner with this training speaks the factory's language and likes measured results.",
+   "hook": "Saw Lean Six Sigma on your profile, which is rare in HR. Have you ever mapped why people leave?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Chief People Officer: HR Director of the Year",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Chief People Officer",
+    "HR Director of the Year"
+   ],
+   "why": "A person who enters or wins this award wants visible results.",
+   "hook": "Saw HR Director of the Year on your profile. What are you working on next?",
+   "check": "Several UK awards use this title. Read the profile to see which one before you mention it."
+  },
+  {
+   "name": "HR Manager: HR Excellence Awards",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Manager",
+    "HR Excellence Awards"
+   ],
+   "why": "A shortlisted HR manager likes projects with a number at the end.",
+   "hook": "Saw the HR Excellence Awards on your profile. Which project was that for?",
+   "check": "Confirm the award is the UK one.",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR directors in factories who write labour turnover",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "HR Director",
+    "manufacturing",
+    "labour turnover"
+   ],
+   "why": "Labour turnover is the British term, and people who list it on a profile have owned the number.",
+   "hook": "Saw labour turnover on your profile. What made the biggest difference?",
+   "site": "uk.linkedin.com/in/"
+  },
+  {
+   "name": "HR managers who reduced absence and turnover",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "HR Manager",
+    "manufacturing",
+    "reduced turnover"
+   ],
+   "why": "They have done this once and know how hard it is to repeat.",
+   "hook": "Saw that you reduced turnover in a manufacturing role. What would you do first in a new site?",
+   "site": "uk.linkedin.com/in/"
+  },
+  {
+   "name": "Heads of HR in food manufacturing",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Head of HR",
+    "food manufacturing"
+   ],
+   "why": "Food sites run shifts all year and lose many people in the first weeks.",
+   "hook": "Saw you lead HR in food manufacturing. Is the first month where you lose most people?",
+   "site": "uk.linkedin.com/in/",
+   "any_of": [
+    "retention",
+    "engagement",
+    "turnover"
+   ]
+  },
+  {
+   "name": "HR directors in automotive plants",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "HR Director",
+    "automotive"
+   ],
+   "why": "Car and parts makers compete for the same skilled operators.",
+   "hook": "Saw your automotive HR background. Who are you losing operators to?",
+   "site": "uk.linkedin.com/in/",
+   "any_of": [
+    "shop floor",
+    "shopfloor",
+    "plant"
+   ]
+  },
+  {
+   "name": "Site HR managers with shift workers",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "HR Manager",
+    "shift",
+    "factory"
+   ],
+   "why": "Shift patterns are a main reason people leave, and this person manages them.",
+   "hook": "Saw that you look after HR for shift teams. Has a rota change ever cut leavers for you?",
+   "site": "uk.linkedin.com/in/",
+   "any_of": [
+    "employee retention",
+    "staff retention",
+    "retention"
+   ]
+  },
+  {
+   "name": "HR directors in packaging firms",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "HR Director",
+    "packaging",
+    "manufacturing"
+   ],
+   "why": "Packaging plants have many operators and thin margins, so each leaver hurts.",
+   "hook": "Saw you lead HR in packaging. How much does one leaver cost you on a line?",
+   "site": "uk.linkedin.com/in/"
+  },
+  {
+   "name": "HR directors in aerospace manufacturing",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "HR Director",
+    "aerospace",
+    "manufacturing"
+   ],
+   "why": "Skilled people take years to train in aerospace, so keeping them is worth real money.",
+   "hook": "Saw your aerospace HR role. How do you keep skilled fitters and machinists?",
+   "site": "uk.linkedin.com/in/"
+  },
+  {
+   "name": "People directors with a frontline workforce",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "People Director",
+    "frontline",
+    "manufacturing"
+   ],
+   "why": "They use the word frontline themselves, which is the exact group in question.",
+   "hook": "Saw frontline teams on your profile. What keeps your best operators with you?",
+   "site": "uk.linkedin.com/in/"
+  },
+  {
+   "name": "Heads of People in the Midlands",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Head of People",
+    "manufacturing"
+   ],
+   "why": "The Midlands has many factories close together, so staff can move for a small pay rise.",
+   "hook": "Saw you lead people in a Midlands manufacturer. Do people leave you for the factory next door?",
+   "site": "uk.linkedin.com/in/",
+   "any_of": [
+    "Birmingham",
+    "Coventry",
+    "Leicester",
+    "Derby"
+   ]
+  },
+  {
+   "name": "HR directors in the North West",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "HR Director",
+    "manufacturing"
+   ],
+   "why": "A busy factory region with strong competition for operators.",
+   "hook": "Saw you lead HR for a manufacturer in the North West. How tight is the local labour market?",
+   "site": "uk.linkedin.com/in/",
+   "any_of": [
+    "Manchester",
+    "Warrington",
+    "Preston",
+    "Bolton"
+   ]
+  },
+  {
+   "name": "Posts on frontline retention in manufacturing",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "frontline",
+    "retention",
+    "manufacturing"
+   ],
+   "why": "They wrote about the exact problem in the last three months.",
+   "hook": "Read your post on frontline retention. What has worked so far?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "HR Director",
+    "Head of HR",
+    "People Director",
+    "Head of People"
+   ],
+   "check": "Open the author's profile first. Software sellers also post on this."
+  },
+  {
+   "name": "Posts about shop floor engagement",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "shop floor",
+    "proud of our",
+    "HR team"
+   ],
+   "why": "An HR leader who praises the shop floor in public cares about those staff.",
+   "hook": "Read your post about your shop floor team. What do they say makes them stay?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "Posts on starting as HR director at a manufacturer",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "new role",
+    "HR Director",
+    "manufacturing"
+   ],
+   "why": "A new HR director has a first plan to write and looks for quick wins.",
+   "hook": "Congratulations on the new role. Is shop floor turnover in your first plan?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "excited to",
+    "delighted to",
+    "pleased to",
+    "happy to share"
+   ]
+  },
+  {
+   "name": "Posts on long service at factories",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "long service",
+    "manufacturing",
+    "HR"
+   ],
+   "why": "Firms that celebrate long service value people who stay, and want more of them.",
+   "hook": "Saw your long service post. What do those people have in common?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "25 years",
+    "30 years",
+    "20 years"
+   ]
+  },
+  {
+   "name": "CIPD award finalists from industry",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "shortlist"
+   ],
+   "why": "The finalist pages name employers with an active people project and a budget.",
+   "hook": "Saw your company on the People Management Awards shortlist. What did the project change?",
+   "site": "cipdpmas.co.uk",
+   "any_of": [
+    "Foods",
+    "Spirits",
+    "Tyres",
+    "manufacturing"
+   ],
+   "check": "The page names employers, not people. Find the HR director of each one on LinkedIn."
+  },
+  {
+   "name": "HR directors quoted in The Manufacturer",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "HR director"
+   ],
+   "why": "They speak to the trade press about people, so the topic matters to them now.",
+   "hook": "Read your comments in The Manufacturer. Has retention moved since then?",
+   "site": "themanufacturer.com",
+   "any_of": [
+    "retention",
+    "turnover",
+    "skills shortage"
+   ]
+  },
+  {
+   "name": "HR leaders in Food Manufacture magazine",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "HR director"
+   ],
+   "why": "The magazine has a people and skills section that quotes HR leaders in food plants.",
+   "hook": "Read your piece in Food Manufacture. Which part has been hardest on site?",
+   "site": "foodmanufacture.co.uk",
+   "any_of": [
+    "retention",
+    "staff turnover",
+    "people director"
+   ]
+  },
+  {
+   "name": "HR leaders in People Management magazine",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "HR director",
+    "manufacturer"
+   ],
+   "why": "Case studies in the CIPD magazine name the HR lead and the project.",
+   "hook": "Read about your work in People Management. What happened after the article?",
+   "site": "peoplemanagement.co.uk",
+   "any_of": [
+    "retention",
+    "turnover",
+    "shop floor"
+   ]
+  },
+  {
+   "name": "Manufacturers with an HR director on the team page",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "HR Director",
+    "our team",
+    "manufacturer"
+   ],
+   "why": "Company team pages name the HR director, and often give a direct way to reach the firm.",
+   "hook": "Found you on your company's team page. Who owns shop floor retention there, you or operations?",
+   "site": "co.uk",
+   "any_of": [
+    "factory",
+    "production site",
+    "manufacturing site"
+   ],
+   "check": "Skip recruiters and HR firms that show up."
+  },
+  {
+   "name": "Guests on the Manufacturing Leaders podcast",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Manufacturing Leaders",
+    "HR Director"
+   ],
+   "why": "This podcast has had UK factory HR directors on to talk about retention.",
+   "hook": "Listened to your Manufacturing Leaders episode. What would you add to it today?",
+   "site": "buzzsprout.com",
+   "check": "Listen before you send, so the line is true."
+  },
+  {
+   "name": "Manufacturers named Top Employers",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Top Employers",
+    "manufacturing"
+   ],
+   "why": "These UK manufacturers paid to be certified on people practice.",
+   "hook": "Saw your company was named a Top Employer. Is the shop floor as settled as the office?",
+   "site": "workplacejournal.co.uk",
+   "any_of": [
+    "2026",
+    "2027"
+   ],
+   "check": "The page names employers. Find the HR director on LinkedIn."
+  },
+  {
+   "name": "Factory staff reviews that mention turnover",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "high staff turnover",
+    "production operative"
+   ],
+   "why": "Staff say in public that people keep leaving, so the HR director there has the problem now.",
+   "hook": "I work with manufacturers on frontline turnover. Is it a priority on your site this year?",
+   "site": "uk.indeed.com",
+   "check": "Reviews name the employer, not the HR director. Do not quote a bad review in the message."
+  },
+  {
+   "name": "Employer awards in manufacturing",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Best Workplaces",
+    "manufacturing"
+   ],
+   "why": "Firms on this list survey their staff each year and act on it.",
+   "hook": "Saw your company on the Best Workplaces list. Do production teams feel the same as the office?",
+   "site": "greatplacetowork.co.uk",
+   "any_of": [
+    "2026",
+    "production"
+   ],
+   "check": "The list names employers. Find the HR director on LinkedIn."
+  },
+  {
+   "name": "Gender pay reports signed by a factory HR director",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "gender pay gap report",
+    "HR Director",
+    "manufacturing"
+   ],
+   "why": "UK firms with 250 or more staff must publish this report, and the HR director often signs it. That gives you a large employer and a name.",
+   "hook": "Saw your name on your company's gender pay report. Do you look after the production sites too?",
+   "site": "co.uk",
+   "any_of": [
+    "shift",
+    "production",
+    "factory"
+   ],
+   "check": "Open the newest report, since the person who signed an old one may have left."
+  },
+  {
+   "name": "HR leaders who post on factory leavers",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "shop floor",
+    "retention",
+    "our site"
+   ],
+   "why": "Only a person inside a company writes our site, so sellers drop out.",
+   "hook": "Read your post about your site. What has helped most with keeping people?"
+  },
+  {
+   "name": "Posts with exit interview lessons",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "exit interviews",
+    "operators"
+   ],
+   "why": "They already ask leavers why, so they look for a fix.",
+   "hook": "Read your post on exit interviews. What reason came up most?"
+  },
+  {
+   "name": "Posts on new starters who leave early",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "new starters",
+    "production",
+    "first 90 days"
+   ],
+   "why": "Early leavers are the largest part of frontline turnover in many plants.",
+   "hook": "Read your post on new starters. Do most leave before week four?"
+  },
+  {
+   "name": "Comments under Christopher Rainey on retention",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "Christopher Rainey",
+    "retention"
+   ],
+   "why": "The comments are the list. HR leaders reply under Christopher Rainey's posts on keeping people.",
+   "hook": "Saw your comment on Christopher Rainey's retention post. Is that how it looks at your sites?"
+  },
+  {
+   "name": "Comments under David Green on turnover",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "David Green",
+    "people analytics",
+    "turnover"
+   ],
+   "why": "The comments are the list. People who measure leavers join in here.",
+   "hook": "Saw your comment under David Green's post. Do you measure shop floor leavers the same way?"
+  },
+  {
+   "name": "Comments on Employment Rights Act posts",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "Employment Rights Act",
+    "manufacturing"
+   ],
+   "why": "The comments are the list. New rules make each hire and leaver matter more to factory HR.",
+   "hook": "Saw your comment on the Employment Rights Act. Has it changed how you treat new starters?"
+  },
+  {
+   "name": "Win posts on lower turnover",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "reduced",
+    "turnover",
+    "manufacturing"
+   ],
+   "why": "They got a result and may want the next one at another site.",
+   "hook": "Congratulations on bringing turnover down. Which site is next?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "our HR team",
+    "our people team",
+    "our site"
+   ]
+  },
+  {
+   "name": "Viral posts on frontline managers",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "line managers",
+    "shop floor",
+    "people leave"
+   ],
+   "why": "The comments are the list. Many HR leaders agree in public that managers drive leavers.",
+   "hook": "Saw your comment on why people leave line managers. Do your team leaders get any training for it?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "Posts by Perry Timms with active comments",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "Perry Timms",
+    "retention"
+   ],
+   "why": "The comments are the list. Perry Timms's readers are UK people leaders.",
+   "hook": "Saw your comment on Perry Timms's post. How would that work with shift teams?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "HR Director: Cranfield",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "Cranfield"
+   ],
+   "why": "Cranfield is known for manufacturing and management courses, so this person paid to get better.",
+   "hook": "Saw Cranfield on your profile. Which part have you used most on site?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Manager: ICS Learn",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Manager",
+    "ICS Learn"
+   ],
+   "why": "ICS Learn teaches CIPD courses online, so this manager studies while working.",
+   "hook": "Saw you studied with ICS Learn. Did your project cover retention?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Head of HR: AIHR",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of HR",
+    "AIHR"
+   ],
+   "why": "AIHR teaches modern HR skills and people data online.",
+   "hook": "Saw AIHR on your profile. Have you used it on shop floor leaver data yet?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Business Partner: Avado",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Business Partner",
+    "Avado"
+   ],
+   "why": "Avado teaches CIPD qualifications in the UK, and learners often pick a live business problem.",
+   "hook": "Saw Avado on your profile. Was your project about a real problem on site?",
+   "check": "Confirm Avado still runs CIPD courses.",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Events on HR in manufacturing",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "HR",
+    "manufacturing"
+   ],
+   "why": "People who sign up want better answers for factory staff.",
+   "hook": "We are both going to the event on HR in manufacturing. What do you hope to take from it?",
+   "check": "Pick a UK event and click Attend first."
+  },
+  {
+   "name": "Events on frontline retention",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "frontline",
+    "retention"
+   ],
+   "why": "The topic of the event is the problem you solve.",
+   "hook": "We are both signed up for the frontline retention event. What made you join?",
+   "check": "Click Attend first. Skip events run for US firms."
+  },
+  {
+   "name": "Events on employee engagement UK",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "employee engagement",
+    "UK"
+   ],
+   "why": "Engagement is the usual first step HR takes against turnover.",
+   "hook": "We are both attending the engagement event. Do you look after frontline teams?",
+   "check": "Click Attend first."
+  },
+  {
+   "name": "HR Director: Festival of Work",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "Festival of Work"
+   ],
+   "why": "The CIPD show runs on 9 and 10 June 2027 at ExCeL London, and senior HR people name it when they speak or attend.",
+   "hook": "Saw the Festival of Work on your profile. Are you going in June 2027?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Chief People Officer: HRD Summit",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Chief People Officer",
+    "HRD Summit"
+   ],
+   "why": "A summit for HR directors, so the people who name it are senior.",
+   "hook": "Saw the HRD Summit on your profile. Which session stayed with you?",
+   "check": "Confirm the summit still runs under this name."
+  },
+  {
+   "name": "Groups for HR in manufacturing",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "HR",
+    "manufacturing"
+   ],
+   "why": "Members chose a group about their exact job.",
+   "hook": "We are both in the HR in manufacturing group. What is your biggest people issue this quarter?",
+   "check": "Join the group first and check it had posts this month."
+  },
+  {
+   "name": "UK HR groups",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "HR",
+    "UK"
+   ],
+   "why": "Large UK HR groups hold many in-house HR managers.",
+   "hook": "We are both in the UK HR group. Do you work with factory teams?",
+   "check": "Join first. Filter members by job title, since recruiters join too."
+  },
+  {
+   "name": "Groups for UK manufacturing leaders",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "UK",
+    "manufacturing"
+   ],
+   "why": "HR directors sit with operations directors here, and both feel turnover.",
+   "hook": "We are both in the UK manufacturing group. How is hiring and keeping operators for you?",
+   "check": "Join the group first and check it is active."
+  },
+  {
+   "name": "Groups on employee retention",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "employee retention"
+   ],
+   "why": "A person who joins a group on retention has the problem on the desk.",
+   "hook": "We are both in the retention group. Is it frontline staff or office staff for you?",
+   "check": "Join first. Pick a group with UK members."
+  },
+  {
+   "name": "HR Director: employee retention",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "employee retention"
+   ],
+   "why": "They put retention on their own profile, so it is part of what they are judged on.",
+   "hook": "Saw employee retention on your profile. What is your target for the shop floor?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Head of HR: reducing turnover",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of HR",
+    "reducing turnover"
+   ],
+   "why": "The phrase says what they are working on.",
+   "hook": "Saw reducing turnover on your profile. Where are you with it on the frontline?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Head of People: frontline",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of People",
+    "frontline"
+   ],
+   "why": "They describe their staff as frontline, so they do not only think of the office.",
+   "hook": "Saw frontline teams on your profile. What makes people stay past the first year?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Manager: staff turnover",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Manager",
+    "staff turnover"
+   ],
+   "why": "Staff turnover on a profile means they report the number.",
+   "hook": "Saw staff turnover on your profile. Is it going the right way this year?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Group HR Director: transformation",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Group HR Director",
+    "transformation"
+   ],
+   "why": "A change programme has a budget and a date.",
+   "hook": "Saw transformation on your profile. Is the shop floor part of it?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Posts that name our labour turnover",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "our labour turnover",
+    "manufacturing"
+   ],
+   "why": "The word our means the writer works there, so sellers drop out.",
+   "hook": "Read your post on labour turnover. What moved it most?"
+  },
+  {
+   "name": "Posts on struggling to keep operators",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "struggling to retain",
+    "production operatives"
+   ],
+   "why": "The words come from someone inside a plant with an open problem.",
+   "hook": "Read your post on keeping production operatives. What have you tried so far?"
+  },
+  {
+   "name": "Posts asking for retention ideas",
+   "psychology": "buying_intent",
+   "run_on": "google",
+   "terms": [
+    "retention",
+    "factory",
+    "HR"
+   ],
+   "why": "A person who asks for ideas is comparing options now.",
+   "hook": "Saw you asked for retention ideas. Which one did you try?",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60,
+   "any_of": [
+    "any recommendations",
+    "can anyone recommend",
+    "any ideas",
+    "advice please"
+   ]
+  },
+  {
+   "name": "Firms hiring an employee engagement manager",
+   "psychology": "hiring",
+   "run_on": "linkedin_jobs",
+   "terms": [
+    "Employee Engagement Manager",
+    "manufacturing"
+   ],
+   "why": "The company has the problem and has put money behind it.",
+   "hook": "Saw you are hiring an engagement manager. Is shop floor turnover the reason?",
+   "check": "Message the HR director, not the job poster if it is an agency."
+  },
+  {
+   "name": "Firms hiring a site HR manager",
+   "psychology": "hiring",
+   "run_on": "linkedin_jobs",
+   "terms": [
+    "Site HR Manager"
+   ],
+   "why": "A new site HR manager often comes in because people issues grew.",
+   "hook": "Saw the site HR manager role. Is keeping operators part of the brief?",
+   "check": "Message the HR director, not the agency."
+  },
+  {
+   "name": "Firms hiring many production operatives",
+   "psychology": "hiring",
+   "run_on": "linkedin_jobs",
+   "terms": [
+    "Production Operative",
+    "immediate start"
+   ],
+   "why": "Constant operative ads mean people keep leaving.",
+   "hook": "Saw your production operative ads. Is that growth or replacing leavers?",
+   "check": "Skip agency ads. Look for a firm that posts the role again and again."
+  },
+  {
+   "name": "Factories hiring an in-house recruiter",
+   "psychology": "hiring",
+   "run_on": "linkedin_jobs",
+   "terms": [
+    "Talent Acquisition Partner",
+    "manufacturing"
+   ],
+   "why": "A firm that adds a recruiter is paying to refill the same seats.",
+   "hook": "Saw you are adding a recruiter. How many of those hires replace leavers?"
+  },
+  {
+   "name": "HR manager jobs that name retention",
+   "psychology": "hiring",
+   "run_on": "google",
+   "terms": [
+    "HR Manager",
+    "manufacturing",
+    "retention"
+   ],
+   "why": "The ad says in writing that retention is part of the job.",
+   "hook": "Saw retention in your HR manager ad. How big is the gap on the shop floor?",
+   "site": "michaelpage.co.uk",
+   "check": "Agency ads hide the employer. Use the place and sector to find it."
+  },
+  {
+   "name": "Jobs that name labour turnover",
+   "psychology": "hiring",
+   "run_on": "google",
+   "terms": [
+    "labour turnover",
+    "HR",
+    "manufacturing"
+   ],
+   "why": "An ad that names labour turnover shows an open problem and a budget.",
+   "hook": "Saw labour turnover in your job ad. What is the target for the new person?",
+   "site": "reed.co.uk"
+  },
+  {
+   "name": "HR Director: hiring",
+   "psychology": "hiring",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "hiring"
+   ],
+   "why": "An HR director who is hiring has open seats right now.",
+   "hook": "Saw that you are hiring. Are those new roles or replacements?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "HR Director: manufacturing, Birmingham, England",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "manufacturing"
+   ],
+   "why": "The plainest match for the niche.",
+   "hook": "Saw you lead HR in manufacturing. How is frontline turnover compared with last year?",
+   "location": "Birmingham, England",
+   "filters": [
+    "Connections: 2nd"
+   ]
+  },
+  {
+   "name": "Head of HR: food manufacturing",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of HR",
+    "food manufacturing"
+   ],
+   "why": "Food plants have large shift teams and high early leavers.",
+   "hook": "Saw you lead HR in food manufacturing. Which shift loses the most people?"
+  },
+  {
+   "name": "HR Manager: FMCG, Manchester, England",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Manager",
+    "FMCG"
+   ],
+   "why": "Consumer goods plants run fast lines that need full crews.",
+   "hook": "Saw your FMCG background. What happens on the line when three people leave in a week?",
+   "location": "Manchester, England"
+  },
+  {
+   "name": "HR Business Partner: automotive",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Business Partner",
+    "automotive"
+   ],
+   "why": "Car plants and suppliers lose skilled people to each other.",
+   "hook": "Saw you support an automotive business. Do people leave for pay or for shifts?"
+  },
+  {
+   "name": "People Director: engineering, Leeds, England",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "People Director",
+    "engineering"
+   ],
+   "why": "Engineering firms need years to train a replacement.",
+   "hook": "Saw you lead people in engineering. Who is hardest to replace?",
+   "location": "Leeds, England",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  },
+  {
+   "name": "Senior HR Manager: pharmaceutical manufacturing",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Senior HR Manager",
+    "pharmaceutical manufacturing"
+   ],
+   "why": "Trained cleanroom operators are costly to replace.",
+   "hook": "Saw your work in pharmaceutical manufacturing. How long until a new operator is signed off?"
+  },
+  {
+   "name": "HR Director: packaging",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Director",
+    "packaging"
+   ],
+   "why": "Packaging plants have many operators per site.",
+   "hook": "Saw you lead HR in packaging. How many leavers do you replace in a normal month?"
+  },
+  {
+   "name": "Operations Director: manufacturing, Sheffield, England",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Operations Director",
+    "manufacturing"
+   ],
+   "why": "Operations feels each empty place on the line and often shares the budget with HR.",
+   "hook": "Saw you run operations in manufacturing. What does an empty place on the line cost you a shift?",
+   "location": "Sheffield, England",
+   "filters": [
+    "Connections: 2nd"
+   ]
+  },
+  {
+   "name": "Head of People: brewery",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Head of People",
+    "brewery"
+   ],
+   "why": "Brewers and drinks makers mix production, warehouse and shift staff.",
+   "hook": "Saw you lead people at a brewer. Is the packaging hall the hardest place to keep staff?"
+  },
+  {
+   "name": "HR Manager: Aston University",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "HR Manager",
+    "Aston University"
+   ],
+   "why": "Aston is in the Midlands, close to a large factory region, and many graduates stay there.",
+   "hook": "Saw you studied at Aston. Did you stay with manufacturing after that?",
+   "filters": [
+    "Industry: Manufacturing"
+   ]
+  }
+ ]
+}

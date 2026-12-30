@@ -1,0 +1,1334 @@
+{
+ "niche": "I help dental clinic owners in Texas get 20 to 30 new patient appointments a month with an AI receptionist.",
+ "niche_type": "local",
+ "location": "Texas, United States",
+ "job_titles": [
+  "Dentist",
+  "DDS",
+  "DMD",
+  "General Dentist",
+  "Cosmetic Dentist",
+  "Pediatric Dentist",
+  "Orthodontist",
+  "Practice Owner",
+  "Dental Office Manager",
+  "Dental Practice Owner",
+  "Founder"
+ ],
+ "not_buyers": [
+  "Dental Marketing",
+  "Marketing Agency",
+  "AI Receptionist",
+  "Dental Consultant",
+  "Dental Software"
+ ],
+ "assumptions": [
+  "The buyer is the owner of an independent clinic, not an associate or a large chain.",
+  "Orthodontists, pediatric dentists and oral surgeons who own a clinic count as dental clinic owners.",
+  "Office managers appear in two lists as a way to reach the owner."
+ ],
+ "persona": {
+  "who": "Dentist who owns one to five clinics in Texas",
+  "wants": "20 to 30 more new patients on the schedule each month without another front desk hire",
+  "symptoms": [
+   "Hiring a receptionist",
+   "Reviews about unanswered calls",
+   "Accepting new patients posts",
+   "New or second location"
+  ],
+  "job_titles": [
+   "Dentist",
+   "DDS",
+   "Practice Owner",
+   "General Dentist",
+   "Cosmetic Dentist",
+   "Pediatric Dentist",
+   "Orthodontist",
+   "Oral Surgeon",
+   "Founder",
+   "Dental Office Manager"
+  ],
+  "influencers": [
+   "Mark Costes DDS",
+   "Kirk Behrendt",
+   "Gary Takacs",
+   "Howard Farran"
+  ],
+  "events": [
+   "The TDA Meeting",
+   "Southwest Dental Conference",
+   "Star of the South Dental Meeting",
+   "AGD Lone Star Dental Conference",
+   "SmileCon"
+  ]
+ },
+ "skipped": {},
+ "lists": [
+  {
+   "name": "Dentists who follow Mark Costes",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist"
+   ],
+   "why": "Mark Costes teaches dentists to run a practice as a business, so their followers already think about new patient numbers.",
+   "hook": "Saw that you follow Mark Costes.",
+   "followers_of": "Mark Costes",
+   "check": "Two profiles with this name exist, pick the one for Dental Success Institute. Confirm the follower count on LinkedIn, and that your account shows the Followers of filter."
+  },
+  {
+   "name": "Owners who follow Kirk Behrendt",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dental Practice Owner"
+   ],
+   "why": "Kirk Behrendt coaches owners on better systems and team time, which is where an AI receptionist fits.",
+   "hook": "Noticed you follow Kirk Behrendt's practice coaching.",
+   "followers_of": "Kirk Behrendt",
+   "check": "Confirm the follower count on LinkedIn, and that your account shows the Followers of filter."
+  },
+  {
+   "name": "DDS profiles who follow Gary Takacs",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS"
+   ],
+   "why": "Gary Takacs's teaching is about leaving PPO plans, and a practice that does that needs a steady flow of new patients.",
+   "hook": "Saw you follow Gary Takacs on building an insurance independent practice.",
+   "followers_of": "Gary Takacs",
+   "check": "Confirm the follower count on LinkedIn, and that your account shows the Followers of filter."
+  },
+  {
+   "name": "General dentists who follow Howard Farran",
+   "psychology": "influencer",
+   "run_on": "linkedin_people",
+   "terms": [
+    "General Dentist"
+   ],
+   "why": "Howard Farran founded Dentaltown, and their audience is practising dentists who talk about overhead and staff cost.",
+   "hook": "Saw that you follow Howard Farran.",
+   "followers_of": "Howard Farran",
+   "check": "Confirm the follower count on LinkedIn, and that your account shows the Followers of filter."
+  },
+  {
+   "name": "Owners in the Texas Dental Association",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "Texas Dental Association"
+   ],
+   "why": "Dues paying members in the exact state served, and mostly in private practice.",
+   "hook": "Saw the Texas Dental Association on your profile."
+  },
+  {
+   "name": "DDS in the Greater Houston Dental Society",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS",
+    "Greater Houston Dental Society"
+   ],
+   "why": "Active in the local society, so likely settled in the Houston area with a practice to fill.",
+   "hook": "Noticed you are part of the Greater Houston Dental Society.",
+   "location": "Houston, Texas"
+  },
+  {
+   "name": "Dentists in the Dallas County Dental Society",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "Dallas County Dental Society"
+   ],
+   "why": "Local society members compete in a crowded city where a missed call goes to the next clinic.",
+   "hook": "Saw your Dallas County Dental Society membership.",
+   "location": "Dallas, Texas",
+   "check": "Confirm the society's current name."
+  },
+  {
+   "name": "Dentists in the San Antonio District Dental Society",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "San Antonio District Dental Society"
+   ],
+   "why": "Local society members are established clinicians in one city, easy to serve and easy to refer.",
+   "hook": "Saw the San Antonio District Dental Society on your profile.",
+   "location": "San Antonio, Texas",
+   "check": "Confirm the society's current name."
+  },
+  {
+   "name": "Owners in the Dentist Entrepreneur Organization",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "Dentist Entrepreneur Organization"
+   ],
+   "why": "Members want to add locations, and phones are the first thing that breaks when they do.",
+   "hook": "Saw that you are part of the DEO community."
+  },
+  {
+   "name": "Practice owners in Seattle Study Club",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS",
+    "Seattle Study Club"
+   ],
+   "why": "They pay every year to improve and usually own the practice, often with high value cases.",
+   "hook": "Noticed Seattle Study Club on your profile."
+  },
+  {
+   "name": "Dentists in the Academy of General Dentistry",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "General Dentist",
+    "Academy of General Dentistry"
+   ],
+   "why": "General dentists depend on a constant flow of new patients more than specialists do.",
+   "hook": "Saw you are a member of the Academy of General Dentistry."
+  },
+  {
+   "name": "Office managers in AADOM",
+   "psychology": "community",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dental Office Manager",
+    "AADOM"
+   ],
+   "why": "They run the front desk every day and bring the owner the case for fixing missed calls.",
+   "hook": "Saw AADOM on your profile, so you know the front desk from the inside.",
+   "check": "This is the person who influences the purchase, not the owner. Ask for the owner."
+  },
+  {
+   "name": "Texas dentists with FAGD",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "FAGD"
+   ],
+   "why": "Hundreds of course hours show they invest in the practice and can pay for growth.",
+   "hook": "Congratulations on your FAGD, that is a lot of hours."
+  },
+  {
+   "name": "Texas dentists with MAGD",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS",
+    "MAGD"
+   ],
+   "why": "The highest AGD level, held by experienced dentists who usually own the clinic.",
+   "hook": "Your MAGD caught my eye, few dentists get there."
+  },
+  {
+   "name": "Dentists with AACD in the profile",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Cosmetic Dentist",
+    "AACD"
+   ],
+   "why": "Cosmetic cases are high value, so one missed call costs them a lot.",
+   "hook": "Saw your AACD work in cosmetic dentistry."
+  },
+  {
+   "name": "Dentists who are ICOI members or fellows",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "ICOI"
+   ],
+   "why": "Implant cases are worth thousands, so extra booked consults pay for the system fast.",
+   "hook": "Noticed your ICOI credential in implants."
+  },
+  {
+   "name": "Invisalign providers in Texas",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "Invisalign Provider"
+   ],
+   "why": "They already spend to attract aligner patients and need every enquiry answered.",
+   "hook": "Saw that you are an Invisalign provider."
+  },
+  {
+   "name": "Board certified pediatric dentists",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Pediatric Dentist",
+    "Board Certified"
+   ],
+   "why": "Parents call at lunch and after work, exactly when a small front desk is busy.",
+   "hook": "Saw that you are a board certified pediatric dentist."
+  },
+  {
+   "name": "Texas Monthly Super Dentists",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS",
+    "Super Dentist"
+   ],
+   "why": "The award brings a wave of calls, and they already care about their public image.",
+   "hook": "Congratulations on the Super Dentists listing.",
+   "check": "Confirm the award is still published in Texas."
+  },
+  {
+   "name": "Top Dentist award holders",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "Top Dentist"
+   ],
+   "why": "They promote the award to win patients, so growth matters to them.",
+   "hook": "Saw your Top Dentist award."
+  },
+  {
+   "name": "Owner dentists on the Inc 5000",
+   "psychology": "certification",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Founder",
+    "Dental",
+    "Inc 5000"
+   ],
+   "why": "A fast growing dental group has more calls than people to answer them.",
+   "hook": "Congratulations on making the Inc 5000."
+  },
+  {
+   "name": "Houston practice owner profiles",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "dentist",
+    "practice owner",
+    "Houston"
+   ],
+   "why": "Google shows owner profiles that LinkedIn's own search limits, in the largest Texas city.",
+   "hook": "Saw that you own your practice in Houston.",
+   "site": "linkedin.com/in/"
+  },
+  {
+   "name": "Dallas owner DDS profiles",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "DDS",
+    "Dallas"
+   ],
+   "why": "The words owner or founder separate buyers from associates who cannot decide.",
+   "hook": "Saw that you run your own practice in Dallas.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "owner",
+    "founder"
+   ]
+  },
+  {
+   "name": "Austin dentists who own the clinic",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "dentist",
+    "Austin, Texas"
+   ],
+   "why": "Austin has many new clinics competing for people who just moved there.",
+   "hook": "Saw that you own a clinic in Austin.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "owner",
+    "private practice"
+   ]
+  },
+  {
+   "name": "San Antonio owner dentists",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "dentist",
+    "San Antonio",
+    "owner"
+   ],
+   "why": "Owner operators there often have one or two people at the front desk.",
+   "hook": "Saw that you own your dental practice in San Antonio.",
+   "site": "linkedin.com/in/"
+  },
+  {
+   "name": "Texas dentists with several locations",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "dentist",
+    "Texas"
+   ],
+   "why": "Each extra location adds calls and front desk cost, so one system across all of them makes sense.",
+   "hook": "Saw that you run more than one location.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "multiple locations",
+    "two locations",
+    "three locations",
+    "multi-practice owner"
+   ]
+  },
+  {
+   "name": "Texas start up practice owners",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "dentist",
+    "Texas"
+   ],
+   "why": "A new practice has empty chairs and needs new patients from the first month.",
+   "hook": "Congratulations on opening your own practice.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "startup practice",
+    "start-up practice",
+    "opened my own practice"
+   ]
+  },
+  {
+   "name": "Texas orthodontist owners",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "orthodontist",
+    "owner",
+    "Texas"
+   ],
+   "why": "Free consults are booked by phone, and each start is worth thousands.",
+   "hook": "Saw that you own an orthodontic practice in Texas.",
+   "site": "linkedin.com/in/"
+  },
+  {
+   "name": "Texas pediatric dentist owners",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "pediatric dentist",
+    "Texas"
+   ],
+   "why": "Parents book for several children in one call, so each answered call is worth more.",
+   "hook": "Saw that you own a pediatric practice in Texas.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "owner",
+    "founder"
+   ]
+  },
+  {
+   "name": "Texas implant dentists who own",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "dental implants",
+    "Texas"
+   ],
+   "why": "High value treatment, so a few extra consults a month cover the cost.",
+   "hook": "Saw that implants are a big part of your practice.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "practice owner",
+    "owner"
+   ]
+  },
+  {
+   "name": "Texas oral surgeon owners",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "oral surgeon",
+    "Texas"
+   ],
+   "why": "Referred patients call around, and the first office that answers usually gets them.",
+   "hook": "Saw that you lead an oral surgery practice in Texas.",
+   "site": "linkedin.com/in/",
+   "any_of": [
+    "owner",
+    "partner"
+   ]
+  },
+  {
+   "name": "Texas dentists taking new patients, posts",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "accepting new patients",
+    "dentist",
+    "Texas"
+   ],
+   "why": "They say in public that they have open chairs, which is the result you sell.",
+   "hook": "Saw your post that you are accepting new patients.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "Texas practice grand opening posts",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "grand opening",
+    "Texas"
+   ],
+   "why": "A new office must fill its schedule quickly.",
+   "hook": "Congratulations on the grand opening.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "dental",
+    "dentistry"
+   ]
+  },
+  {
+   "name": "New second location posts",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "second location",
+    "Texas"
+   ],
+   "why": "They are growing now, and phones double before staff does.",
+   "hook": "Congratulations on the second location.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "dental",
+    "dentistry"
+   ]
+  },
+  {
+   "name": "Practice purchase posts",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "Texas",
+    "dentist"
+   ],
+   "why": "A new owner reviews every cost and system in the first months.",
+   "hook": "Congratulations on buying the practice.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "acquired a practice",
+    "bought a practice",
+    "new practice owner",
+    "purchased a practice"
+   ]
+  },
+  {
+   "name": "Practice anniversary posts",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "practice",
+    "dentist",
+    "Texas"
+   ],
+   "why": "An owner who marks an anniversary has a stable business and a budget.",
+   "hook": "Congratulations on the practice anniversary.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "years in practice",
+    "practice anniversary",
+    "years in business"
+   ]
+  },
+  {
+   "name": "Dentists posting about front desk trouble",
+   "psychology": "google",
+   "run_on": "google",
+   "terms": [
+    "dental practice",
+    "front desk"
+   ],
+   "why": "They name the exact problem that an AI receptionist removes.",
+   "hook": "Your post about the front desk rang true.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60,
+   "any_of": [
+    "short staffed",
+    "missed calls",
+    "turnover"
+   ],
+   "check": "Vendors post these words too. Message dentists only."
+  },
+  {
+   "name": "Dentists on the map in Houston",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "The largest city in Texas has the largest number of independent clinics.",
+   "hook": "I was looking at dental clinics in Houston and found yours.",
+   "location": "Houston, Texas"
+  },
+  {
+   "name": "Dentists on the map in Dallas",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "Dense competition means that a caller who gets voicemail dials the next clinic.",
+   "hook": "Found your clinic while looking at dentists in Dallas.",
+   "location": "Dallas, Texas"
+  },
+  {
+   "name": "Dentists on the map in San Antonio",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "Many family owned clinics with small front desk teams.",
+   "hook": "Found your clinic on the map in San Antonio.",
+   "location": "San Antonio, Texas"
+  },
+  {
+   "name": "Dentists on the map in Austin",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "New residents search for a dentist on the map and call the first few.",
+   "hook": "Found your clinic while looking at dentists in Austin.",
+   "location": "Austin, Texas"
+  },
+  {
+   "name": "Dentists on the map in Fort Worth",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "A growing city where many clinics are still independent.",
+   "hook": "Found your clinic while looking at dentists in Fort Worth.",
+   "location": "Fort Worth, Texas"
+  },
+  {
+   "name": "Dentists on the map in El Paso",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "Bilingual callers are common, so an assistant with English and Spanish is a strong opening.",
+   "hook": "Found your clinic in El Paso, where many callers prefer Spanish.",
+   "location": "El Paso, Texas"
+  },
+  {
+   "name": "Dentists on the map in Plano",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "Higher income suburb with well reviewed private clinics that can pay.",
+   "hook": "Found your clinic while looking at dentists in Plano.",
+   "location": "Plano, Texas"
+  },
+  {
+   "name": "Dentists on the map in Frisco",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "Fast growing suburb where young families look for a new dentist.",
+   "hook": "Found your clinic while looking at family dentists in Frisco.",
+   "location": "Frisco, Texas"
+  },
+  {
+   "name": "Dentists on the map in Katy",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "Family suburb of Houston with many newer practices.",
+   "hook": "Found your clinic while looking at dentists in Katy.",
+   "location": "Katy, Texas"
+  },
+  {
+   "name": "Dentists on the map in Corpus Christi",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "Fewer agencies sell here, so owners get fewer messages like yours.",
+   "hook": "Found your clinic in Corpus Christi.",
+   "location": "Corpus Christi, Texas"
+  },
+  {
+   "name": "Dentists on the map in Lubbock",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "One clinic serves people from many small towns, who book by phone.",
+   "hook": "Found your clinic in Lubbock.",
+   "location": "Lubbock, Texas"
+  },
+  {
+   "name": "Dentists on the map in McAllen",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist"
+   ],
+   "why": "Large bilingual market with many independent clinics.",
+   "hook": "Found your clinic in McAllen.",
+   "location": "McAllen, Texas"
+  },
+  {
+   "name": "Emergency dentists in Houston",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "emergency dentist"
+   ],
+   "why": "Emergency callers do not leave a voicemail, so each missed call is lost money.",
+   "hook": "Saw that you take dental emergencies in Houston.",
+   "location": "Houston, Texas"
+  },
+  {
+   "name": "Emergency dentists in Dallas",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "emergency dentist"
+   ],
+   "why": "They promise fast help, so a call after hours must be answered.",
+   "hook": "Saw that you take dental emergencies in Dallas.",
+   "location": "Dallas, Texas"
+  },
+  {
+   "name": "Implant clinics in Austin",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dental implants clinic"
+   ],
+   "why": "One extra implant case can pay for months of the service.",
+   "hook": "Saw that you place implants in Austin.",
+   "location": "Austin, Texas"
+  },
+  {
+   "name": "Orthodontists in San Antonio",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "orthodontist"
+   ],
+   "why": "Consults are booked by phone and each start is worth thousands.",
+   "hook": "Found your orthodontic practice in San Antonio.",
+   "location": "San Antonio, Texas"
+  },
+  {
+   "name": "Pediatric dentists in Fort Worth",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "pediatric dentist"
+   ],
+   "why": "Parents call around school hours when the desk is busiest.",
+   "hook": "Found your pediatric practice in Fort Worth.",
+   "location": "Fort Worth, Texas"
+  },
+  {
+   "name": "Dentists open on Saturday in Dallas",
+   "psychology": "other_sites",
+   "run_on": "google_maps",
+   "terms": [
+    "dentist open Saturday"
+   ],
+   "location": "Dallas, Texas",
+   "why": "A clinic with long hours pays for calls it cannot always answer. Read its reviews for phone complaints.",
+   "hook": "Saw that your Dallas clinic opens on Saturdays."
+  },
+  {
+   "name": "Yelp: Houston clinics that offer emergency care",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "emergency dentist",
+    "Houston, TX"
+   ],
+   "why": "They advertise urgent care, so an unanswered call breaks the promise.",
+   "hook": "Saw your emergency care on Yelp.",
+   "site": "yelp.com/biz/"
+  },
+  {
+   "name": "Zocdoc: Texas dental practices",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Texas",
+    "dental"
+   ],
+   "why": "They already pay a platform for each new patient booking.",
+   "hook": "Saw your practice on Zocdoc.",
+   "site": "zocdoc.com/practice/"
+  },
+  {
+   "name": "BBB: Texas dental businesses",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "dentist",
+    "Texas"
+   ],
+   "why": "The page often names the owner and gives the phone and website.",
+   "hook": "Found your practice on the BBB site.",
+   "site": "bbb.org/us/tx/"
+  },
+  {
+   "name": "AACD member profiles in Texas",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Texas",
+    "DDS"
+   ],
+   "why": "Cosmetic dentists with a public page who depend on private pay enquiries.",
+   "hook": "Found your profile on the AACD site.",
+   "site": "aacd.com",
+   "check": "Open the member search on the site if Google shows few pages."
+  },
+  {
+   "name": "Invisalign provider pages in Texas",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "TX"
+   ],
+   "why": "The provider page shows an active aligner practice that wants enquiries.",
+   "hook": "Saw your Invisalign provider page.",
+   "site": "providerbio.invisalign.com"
+  },
+  {
+   "name": "Healthgrades: Texas dentists",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "dentistry",
+    "TX",
+    "accepting new patients"
+   ],
+   "why": "The page itself says they have room for new patients.",
+   "hook": "Healthgrades shows that you are accepting new patients.",
+   "site": "healthgrades.com"
+  },
+  {
+   "name": "WebMD: Texas dental group practices",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "Texas",
+    "dental"
+   ],
+   "why": "Group practices have more chairs to fill and more calls to answer.",
+   "hook": "Found your group practice on WebMD.",
+   "site": "doctor.webmd.com"
+  },
+  {
+   "name": "Facebook: Texas clinics with a new patient special",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "new patient special",
+    "dentist",
+    "Texas"
+   ],
+   "why": "They already spend money to make the phone ring.",
+   "hook": "Saw your new patient special on Facebook.",
+   "site": "facebook.com"
+  },
+  {
+   "name": "Instagram: Texas cosmetic dentists",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "cosmetic dentist",
+    "Texas"
+   ],
+   "why": "They market themselves actively, and enquiries arrive in the evening.",
+   "hook": "Saw your smile cases on Instagram.",
+   "site": "instagram.com",
+   "any_of": [
+    "DDS",
+    "DMD"
+   ]
+  },
+  {
+   "name": "Dentaltown: owners asking about phones",
+   "psychology": "other_sites",
+   "run_on": "google",
+   "terms": [
+    "front desk"
+   ],
+   "why": "Dentists ask each other for help here, in their own words.",
+   "hook": "Read your Dentaltown thread about the front desk.",
+   "site": "dentaltown.com",
+   "any_of": [
+    "missed calls",
+    "answering service",
+    "call tracking"
+   ],
+   "check": "Profiles do not always show the state. Confirm Texas before you write."
+  },
+  {
+   "name": "Dentists posting that they opened a practice",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "dentist",
+    "opened my practice"
+   ],
+   "why": "A new owner has chairs to fill now.",
+   "hook": "Congratulations on opening your practice.",
+   "check": "The posts filter has no place. Keep only authors in Texas."
+  },
+  {
+   "name": "Dentists posting about no-shows",
+   "psychology": "viral_post",
+   "run_on": "linkedin_posts",
+   "terms": [
+    "dental",
+    "no-shows"
+   ],
+   "why": "They feel the cost of empty chairs and are looking for a fix.",
+   "hook": "Your post about no-shows was spot on.",
+   "check": "Vendors post this too. Keep only dentists in Texas."
+  },
+  {
+   "name": "Mark Costes posts on new patients",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "Mark Costes",
+    "new patients"
+   ],
+   "why": "The people who comment are the list: owners who care about new patient numbers.",
+   "hook": "Saw your comment on Mark Costes's post.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "Kirk Behrendt posts on the team",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "Kirk Behrendt",
+    "team"
+   ],
+   "why": "The comments are the list: owners who struggle with staff and systems.",
+   "hook": "Saw your comment on Kirk Behrendt's post about the team.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "Gary Takacs posts on insurance",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "Gary Takacs",
+    "PPO"
+   ],
+   "why": "The comments are the list: owners leaving insurance plans who need new patients to replace them.",
+   "hook": "Saw your comment on Gary Takacs's PPO post.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90
+  },
+  {
+   "name": "Howard Farran posts on staffing",
+   "psychology": "viral_post",
+   "run_on": "google",
+   "terms": [
+    "Howard Farran",
+    "dentist"
+   ],
+   "why": "The comments are the list: practising dentists who speak openly about staff.",
+   "hook": "Saw your comment on Howard Farran's post.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "staff",
+    "front desk",
+    "hiring"
+   ]
+  },
+  {
+   "name": "Texas dentists trained at Spear",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "Spear Education"
+   ],
+   "why": "Spear also teaches practice growth, so they already pay to grow.",
+   "hook": "Saw Spear Education on your profile."
+  },
+  {
+   "name": "Texas dentists trained at Kois",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS",
+    "Kois Center"
+   ],
+   "why": "A costly programme that owners take to do bigger cases, which need more consults.",
+   "hook": "Saw that you trained at the Kois Center.",
+   "check": "Name not checked online. Confirm how members write it."
+  },
+  {
+   "name": "Texas dentists trained at Dawson",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "Dawson Academy"
+   ],
+   "why": "The training costs time and money, so the practice has a budget for growth.",
+   "hook": "Saw the Dawson Academy on your profile."
+  },
+  {
+   "name": "Texas dentists trained at Pankey",
+   "psychology": "edtech",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS",
+    "Pankey Institute"
+   ],
+   "why": "Pankey dentists run relationship based private practices where the first call matters.",
+   "hook": "Saw the Pankey Institute on your profile.",
+   "check": "Name not checked online. Confirm how members write it."
+  },
+  {
+   "name": "Events for dental practice owners",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "dental practice growth"
+   ],
+   "why": "People who sign up want the practice to grow now.",
+   "hook": "Saw you are attending the same dental growth event."
+  },
+  {
+   "name": "Events on AI in dentistry",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_events",
+   "terms": [
+    "AI dentistry"
+   ],
+   "why": "They already believe in AI for the clinic and are choosing where to start.",
+   "hook": "Saw you signed up for the AI in dentistry event.",
+   "check": "Vendors attend too. Message dentists only."
+  },
+  {
+   "name": "TDA Meeting speakers and visitors",
+   "psychology": "linkedin_events",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "TDA Meeting"
+   ],
+   "why": "It is the state meeting, so it gathers Texas dentists.",
+   "hook": "Saw the TDA Meeting on your profile."
+  },
+  {
+   "name": "Posts about the Southwest Dental Conference",
+   "psychology": "linkedin_events",
+   "run_on": "google",
+   "terms": [
+    "Southwest Dental Conference"
+   ],
+   "why": "Visitors walk the exhibit hall looking for something new for the practice.",
+   "hook": "Saw your post from the Southwest Dental Conference.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 365
+  },
+  {
+   "name": "Groups for dental practice owners",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "dental practice owners"
+   ],
+   "why": "They joined to talk about running the business, not only about teeth.",
+   "hook": "We are both in the practice owners group."
+  },
+  {
+   "name": "Groups for dentists in Texas",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "Texas dentists"
+   ],
+   "why": "The right job and the right state in one place.",
+   "hook": "We are both in the Texas dentists group."
+  },
+  {
+   "name": "Groups for dental practice management",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "dental practice management"
+   ],
+   "why": "Members care about schedules, phones and front desk work.",
+   "hook": "We are both in the practice management group."
+  },
+  {
+   "name": "Groups for dental office managers",
+   "psychology": "linkedin_groups",
+   "run_on": "linkedin_groups",
+   "terms": [
+    "dental office managers"
+   ],
+   "why": "They feel the missed calls first and speak to the owner every day.",
+   "hook": "We are both in the office managers group."
+  },
+  {
+   "name": "Dentists who say they take new patients",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "accepting new patients"
+   ],
+   "why": "They put open chairs in the headline.",
+   "hook": "Saw in your headline that you are accepting new patients."
+  },
+  {
+   "name": "Dentists who write new practice owner",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "new practice owner"
+   ],
+   "why": "The first year is when patients and systems matter most.",
+   "hook": "Congratulations on becoming a practice owner."
+  },
+  {
+   "name": "Dentists who write private practice owner",
+   "psychology": "buying_intent",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS",
+    "private practice owner"
+   ],
+   "why": "The headline names the decision maker, so no time goes to associates.",
+   "hook": "Saw that you own a private practice."
+  },
+  {
+   "name": "Posts asking for a dental answering service",
+   "psychology": "buying_intent",
+   "run_on": "google",
+   "terms": [
+    "dental",
+    "answering service"
+   ],
+   "why": "They ask in public for the exact kind of help you sell.",
+   "hook": "Saw your question about answering services.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 90,
+   "any_of": [
+    "recommend",
+    "recommendations",
+    "looking for",
+    "anyone use"
+   ]
+  },
+  {
+   "name": "Posts asking for dental marketing help",
+   "psychology": "buying_intent",
+   "run_on": "google",
+   "terms": [
+    "dental practice",
+    "new patients"
+   ],
+   "why": "They want more new patients and ask others how.",
+   "hook": "Saw your question about getting more new patients.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60,
+   "any_of": [
+    "any recommendations",
+    "can anyone recommend",
+    "any suggestions"
+   ]
+  },
+  {
+   "name": "Texas dentists adding a doctor",
+   "psychology": "buying_intent",
+   "run_on": "google",
+   "terms": [
+    "associate dentist",
+    "Texas"
+   ],
+   "why": "A new associate means a second schedule to fill.",
+   "hook": "Saw that a new associate joined your practice.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60,
+   "any_of": [
+    "welcome",
+    "joined our practice",
+    "joining our team"
+   ]
+  },
+  {
+   "name": "Dental receptionist jobs in Houston",
+   "psychology": "hiring",
+   "run_on": "linkedin_jobs",
+   "terms": [
+    "dental receptionist"
+   ],
+   "why": "They pay for the exact job that the AI receptionist helps with.",
+   "hook": "Saw that you are hiring a receptionist in Houston.",
+   "location": "Houston, Texas"
+  },
+  {
+   "name": "Dental receptionist jobs in Dallas",
+   "psychology": "hiring",
+   "run_on": "linkedin_jobs",
+   "terms": [
+    "dental receptionist"
+   ],
+   "why": "An open seat at the desk means calls are being missed today.",
+   "hook": "Saw that you are hiring a receptionist in Dallas.",
+   "location": "Dallas, Texas"
+  },
+  {
+   "name": "Patient coordinator jobs in Texas dental",
+   "psychology": "hiring",
+   "run_on": "linkedin_jobs",
+   "terms": [
+    "dental patient coordinator"
+   ],
+   "why": "Bigger clinics use this title for the person who books new patients.",
+   "hook": "Saw your opening for a patient coordinator."
+  },
+  {
+   "name": "DentalPost front office jobs",
+   "psychology": "hiring",
+   "run_on": "google",
+   "terms": [
+    "Dental Front Office",
+    "TX"
+   ],
+   "why": "A dental only job board, so every result is a clinic with a desk to cover.",
+   "hook": "Saw your front office job on DentalPost.",
+   "site": "dentalpost.net/dental-jobs/"
+  },
+  {
+   "name": "iHire dental receptionist jobs",
+   "psychology": "hiring",
+   "run_on": "google",
+   "terms": [
+    "dental receptionist",
+    "Texas"
+   ],
+   "why": "Open budget for front desk help right now.",
+   "hook": "Saw your receptionist job post.",
+   "site": "ihire.com"
+  },
+  {
+   "name": "Practice owners with we are hiring in the profile",
+   "psychology": "hiring",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Practice Owner",
+    "hiring",
+    "Dental"
+   ],
+   "why": "The owner is recruiting in person, so the need is urgent.",
+   "hook": "Saw that you are hiring for the practice."
+  },
+  {
+   "name": "Posts hiring a dental front desk",
+   "psychology": "hiring",
+   "run_on": "google",
+   "terms": [
+    "front desk",
+    "dental",
+    "Texas"
+   ],
+   "why": "A current opening at the desk, posted by the clinic itself.",
+   "hook": "Saw your post about the front desk opening.",
+   "site": "linkedin.com/posts/",
+   "recent_days": 60,
+   "any_of": [
+    "hiring",
+    "join our team"
+   ]
+  },
+  {
+   "name": "Owners from UTHealth Houston",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS",
+    "Owner"
+   ],
+   "why": "Graduates of the Houston school usually stay and open a practice nearby.",
+   "hook": "Saw that you studied dentistry at UTHealth Houston.",
+   "location": "Houston, Texas",
+   "filters": [
+    "School: UTHealth Houston School of Dentistry"
+   ]
+  },
+  {
+   "name": "Owners from Texas A&M dentistry",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "Texas A&M College of Dentistry"
+   ],
+   "why": "The Dallas school supplies many North Texas owners.",
+   "hook": "Saw that you are a Texas A&M dentistry graduate.",
+   "location": "Dallas, Texas"
+  },
+  {
+   "name": "Owners from UT Health San Antonio",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "Dentist",
+    "UT Health San Antonio"
+   ],
+   "why": "Local graduates often own a clinic in South Texas.",
+   "hook": "Saw that you trained at UT Health San Antonio.",
+   "location": "San Antonio, Texas"
+  },
+  {
+   "name": "Older owners from Baylor dentistry",
+   "psychology": "industry_college",
+   "run_on": "linkedin_people",
+   "terms": [
+    "DDS",
+    "Baylor College of Dentistry"
+   ],
+   "why": "The school's older name points to dentists with 10 or more years, who usually own.",
+   "hook": "Saw that you are a Baylor College of Dentistry graduate."
+  }
+ ]
+}

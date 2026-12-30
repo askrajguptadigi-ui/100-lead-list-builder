@@ -1,0 +1,12 @@
+{
+  "name": "growthat-lead-lists",
+  "interface": { "displayName": "Growthat Lead Lists" },
+  "plugins": [
+    {
+      "name": "100-lead-list-builder",
+      "source": { "source": "local", "path": "./plugins/100-lead-list-builder" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
